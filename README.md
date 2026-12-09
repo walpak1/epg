@@ -39,24 +39,24 @@ EPG data is provided in XML (and `.xml.gz` where applicable) format.
 
 Example files:
 
-- `astro.xml`
-- `my.xml`
-- `maxstream.xml`
-- `mewatch.xml`
-- `nowplayer.xml`
-- `singtel.xml`
-- `starhub.xml`
-- `vidio.xml`
-- `visionplus.xml`
-- `skygo.nz.xml`
-- `itvx.xml`
-- `virgintvgo.xml` / `virgintvgo.xml.gz`
-- `virginie.xml` / `virginie.xml.gz`
-- `wowtv.xml`
-- `nowtvgb.xml`
-- `nowtvie.xml`
-- `nowtvit.xml`
-- `amazon.xml`
+- 🇲🇾 `astro.xml`
+- 🇲🇾 `my.xml`
+- 🇮🇩 `maxstream.xml`
+- 🇸🇬 `mewatch.xml`
+- 🇭🇰 `nowplayer.xml`
+- 🇸🇬 `singtel.xml`
+- 🇸🇬 `starhub.xml`
+- 🇮🇩 `vidio.xml`
+- 🇮🇩 `visionplus.xml`
+- 🇳🇿 `skygo.nz.xml`
+- 🇬🇧 `itvx.xml`
+- 🇬🇧 `virgintvgo.xml` / `virgintvgo.xml.gz`
+- 🇮🇪 `virginie.xml` / `virginie.xml.gz`
+- 🇩🇪 `wowtv.xml`
+- 🇬🇧 `nowtvgb.xml`
+- 🇮🇪 `nowtvie.xml`
+- 🇮🇹 `nowtvit.xml`
+- 🌐 `amazon.xml`
 
 ## ⚠️ Disclaimer
 
