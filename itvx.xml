@@ -128,10 +128,14 @@
   <programme start="20261209140000 +0800" stop="20261209180000 +0800" channel="ITV.itvx">
     <title lang="en">Good Morning Britain</title>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/54OefyIkbiHPMJUYApbuUX/7dfe2176762fd8ec10f77cd61a318b07/itv1.png"/>
+    <episode-num system="onscreen">S13</episode-num>
+    <category lang="en">News</category>
   </programme>
   <programme start="20261209180000 +0800" stop="20261209190300 +0800" channel="ITV.itvx">
     <title lang="en">This Morning</title>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/54OefyIkbiHPMJUYApbuUX/7dfe2176762fd8ec10f77cd61a318b07/itv1.png"/>
+    <episode-num system="onscreen">S38</episode-num>
+    <category lang="en">Documentaries &amp; Lifestyle</category>
   </programme>
   <programme start="20261209190300 +0800" stop="20261209191000 +0800" channel="ITV.itvx">
     <title lang="en">ITV Regional Weather</title>
@@ -140,10 +144,14 @@
   <programme start="20261209191000 +0800" stop="20261209203000 +0800" channel="ITV.itvx">
     <title lang="en">This Morning</title>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/54OefyIkbiHPMJUYApbuUX/7dfe2176762fd8ec10f77cd61a318b07/itv1.png"/>
+    <episode-num system="onscreen">S38</episode-num>
+    <category lang="en">Documentaries &amp; Lifestyle</category>
   </programme>
   <programme start="20261209203000 +0800" stop="20261209213000 +0800" channel="ITV.itvx">
     <title lang="en">Loose Women</title>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/54OefyIkbiHPMJUYApbuUX/7dfe2176762fd8ec10f77cd61a318b07/itv1.png"/>
+    <episode-num system="onscreen">S30</episode-num>
+    <category lang="en">Documentaries &amp; Lifestyle</category>
   </programme>
   <programme start="20261209213000 +0800" stop="20261209215300 +0800" channel="ITV.itvx">
     <title lang="en">ITV Lunchtime News</title>
@@ -249,17 +257,13 @@
     <episode-num system="onscreen">S5</episode-num>
     <category lang="en">Entertainment &amp; Reality</category>
   </programme>
-  <programme start="20261210075000 +0800" stop="20261210084000 +0800" channel="ITV.itvx">
-    <title lang="en">Long Lost Family: Born Without Trace</title>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/54OefyIkbiHPMJUYApbuUX/7dfe2176762fd8ec10f77cd61a318b07/itv1.png"/>
-    <episode-num system="onscreen">S7</episode-num>
-    <category lang="en">Documentaries &amp; Lifestyle</category>
-  </programme>
-  <programme start="20261210084000 +0800" stop="20261210090000 +0800" channel="ITV.itvx">
+  <programme start="20261210075000 +0800" stop="20261210081500 +0800" channel="ITV.itvx">
     <title lang="en">Gallagher PREM Unleashed</title>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/54OefyIkbiHPMJUYApbuUX/7dfe2176762fd8ec10f77cd61a318b07/itv1.png"/>
+    <episode-num system="onscreen">S6</episode-num>
+    <category lang="en">Sport</category>
   </programme>
-  <programme start="20261210090000 +0800" stop="20261210110000 +0800" channel="ITV.itvx">
+  <programme start="20261210081500 +0800" stop="20261210110000 +0800" channel="ITV.itvx">
     <title lang="en">Shop On TV</title>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/54OefyIkbiHPMJUYApbuUX/7dfe2176762fd8ec10f77cd61a318b07/itv1.png"/>
   </programme>
@@ -1480,6 +1484,8 @@
   <programme start="20261210023000 +0800" stop="20261210030000 +0800" channel="ITV4.itvx">
     <title lang="en">Gallagher PREM Unleashed</title>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/6Dv76O9mtWd6m7DzIavtsf/b3d491289679b8030eae7b4a7db58f2d/itv4.png"/>
+    <episode-num system="onscreen">S6</episode-num>
+    <category lang="en">Sport</category>
   </programme>
   <programme start="20261210030000 +0800" stop="20261210040000 +0800" channel="ITV4.itvx">
     <title lang="en">American Pickers</title>
@@ -1647,6 +1653,8 @@
   <programme start="20261211070500 +0800" stop="20261211074000 +0800" channel="ITV4.itvx">
     <title lang="en">Ligue 1 Highlights</title>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/6Dv76O9mtWd6m7DzIavtsf/b3d491289679b8030eae7b4a7db58f2d/itv4.png"/>
+    <episode-num system="onscreen">S3</episode-num>
+    <category lang="en">Sport</category>
   </programme>
   <programme start="20261211074000 +0800" stop="20261211084000 +0800" channel="ITV4.itvx">
     <title lang="en">Benidorm</title>
@@ -1700,61 +1708,61 @@
     <title lang="en">Teleshopping</title>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/6Dv76O9mtWd6m7DzIavtsf/b3d491289679b8030eae7b4a7db58f2d/itv4.png"/>
   </programme>
-  <programme start="20261209085800 +0800" stop="20261209102800 +0800" channel="FAST1.itvx">
-    <title lang="en">Maggie's Christmas Miracle</title>
-    <desc lang="en">Can three different but connected people find happiness and love? Can busy single mum, Maggie, her son Jordan and his tutor Casey get what they all need this Christmas.</desc>
+  <programme start="20261209234600 +0800" stop="20261210011800 +0800" channel="FAST1.itvx">
+    <title lang="en">Picture a Perfect Christmas</title>
+    <desc lang="en">Caring at Christmas. A photographer returns home to take care of her grandmother, and finds himself involved with a neighbour who needs help in looking after his young nephew.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4L81YGfY8cLXWLYg5zadFF/05473afb02e7b70a49faee1fe4d27adf/09_Logo_ArtLoader__1_.png"/>
     <category lang="en">Film</category>
   </programme>
-  <programme start="20261209102800 +0800" stop="20261209115800 +0800" channel="FAST1.itvx">
-    <title lang="en">A Candlelit Christmas</title>
-    <desc lang="en">Heart-warming romance about a woman who visits her father over Christmas to help with his candle business. Little does she know that he has a charming house guest staying.</desc>
+  <programme start="20261210011800 +0800" stop="20261210025200 +0800" channel="FAST1.itvx">
+    <title lang="en">Christmas at the Greenbrier</title>
+    <desc lang="en">Past lovers reunite at a picturesque hotel over the festive season, where feelings start to rekindle. Is it just the magic of the season or does true love deserve a second chance?</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4L81YGfY8cLXWLYg5zadFF/05473afb02e7b70a49faee1fe4d27adf/09_Logo_ArtLoader__1_.png"/>
     <category lang="en">Film</category>
   </programme>
-  <programme start="20261209085200 +0800" stop="20261209094200 +0800" channel="FAST15.itvx">
+  <programme start="20261209234700 +0800" stop="20261210005700 +0800" channel="FAST15.itvx">
     <title lang="en">The Walking Dead</title>
-    <sub-title lang="en">S8,E7 The Walking Dead: Time for After</sub-title>
-    <desc lang="en">Negan has to enlist the help of his lieutenants in solving a huge issue.</desc>
+    <sub-title lang="en">S2,E1 The Walking Dead: What Lies Ahead</sub-title>
+    <desc lang="en">Rick leads the group out of Atlanta.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3OwBLMGK02eYAulQUXZhb9/f3897536ff65b92677ea50e70f0a8f27/BRAND_AMC_TheWalkingDeadUniverse_IMAGE006_PNG.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S8 E7</episode-num>
-    <episode-num system="xmltv_ns">7.6.</episode-num>
+    <episode-num system="onscreen">S2 E1</episode-num>
+    <episode-num system="xmltv_ns">1.0.</episode-num>
   </programme>
-  <programme start="20261209094200 +0800" stop="20261209105200 +0800" channel="FAST15.itvx">
+  <programme start="20261210005700 +0800" stop="20261210014600 +0800" channel="FAST15.itvx">
     <title lang="en">The Walking Dead</title>
-    <sub-title lang="en">S8,E8 The Walking Dead: How It's Gotta Be</sub-title>
-    <desc lang="en">Free from the Sanctuary, the Saviors launch multiple attacks to gain an edge in the war.</desc>
+    <sub-title lang="en">S2,E2 The Walking Dead: Bloodletting</sub-title>
+    <desc lang="en">Rick struggles to save someone.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3OwBLMGK02eYAulQUXZhb9/f3897536ff65b92677ea50e70f0a8f27/BRAND_AMC_TheWalkingDeadUniverse_IMAGE006_PNG.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S8 E8</episode-num>
-    <episode-num system="xmltv_ns">7.7.</episode-num>
+    <episode-num system="onscreen">S2 E2</episode-num>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
   </programme>
-  <programme start="20261208140000 +0800" stop="20261210135900 +0800" channel="FAST11.itvx">
+  <programme start="20261209140000 +0800" stop="20261210135900 +0800" channel="FAST11.itvx">
     <title lang="en">Yankee Candle Cosy Xmas: Roaring Fire 24/7</title>
     <desc lang="en">Presented by Yankee Candle, set the scene for Christmas with this slow TV festive fireplace.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/6LaAa4l5QMa1DxTe9yRi7R/ba57f8a570cf49b3a15d718452b0d74e/yankeecandle-Logo_Tile_1x1.png"/>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20261209090000 +0800" stop="20261209104000 +0800" channel="FAST8.itvx">
+  <programme start="20261209224700 +0800" stop="20261210002600 +0800" channel="FAST8.itvx">
     <title lang="en">Wire in the Blood</title>
-    <sub-title lang="en">S4,E4 Wounded Surgeon</sub-title>
-    <desc lang="en">An error, which resulted in the conviction of an innocent man, means that all Tony Hill's cases will be scrutinised by the police and media.</desc>
+    <sub-title lang="en">S5,E1 The Colour of Amber</sub-title>
+    <desc lang="en">When someone witnesses an 11-year-old girl being seized from a tough housing estate, Alex and Tony know that they may only have hours to get her back alive.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/6rtWiU6OtjkfT9Npfc5P0X/93055b91fe2b1cc98d041cdbd8c6421f/ITV_CrimeDrama_Lockup.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S4 E4</episode-num>
-    <episode-num system="xmltv_ns">3.3.</episode-num>
+    <episode-num system="onscreen">S5 E1</episode-num>
+    <episode-num system="xmltv_ns">4.0.</episode-num>
   </programme>
-  <programme start="20261209104000 +0800" stop="20261209122600 +0800" channel="FAST8.itvx">
-    <title lang="en">Lewis</title>
-    <sub-title lang="en">S7,E3 Intelligent Design</sub-title>
-    <desc lang="en">As Lewis and Hobson embark on a relationship, a former Oxford don is murdered on the night of his release from prison after being crushed to death by a car.</desc>
+  <programme start="20261210002600 +0800" stop="20261210020700 +0800" channel="FAST8.itvx">
+    <title lang="en">Wire in the Blood</title>
+    <sub-title lang="en">S5,E2 Nocebo</sub-title>
+    <desc lang="en">Alex investigates the murders of a teenage girl and a young boy. As the trail of clues leads to animal sacrifices, Alex and her son become targets...</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/6rtWiU6OtjkfT9Npfc5P0X/93055b91fe2b1cc98d041cdbd8c6421f/ITV_CrimeDrama_Lockup.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S7 E3</episode-num>
-    <episode-num system="xmltv_ns">6.2.</episode-num>
+    <episode-num system="onscreen">S5 E2</episode-num>
+    <episode-num system="xmltv_ns">4.1.</episode-num>
   </programme>
-  <programme start="20261209020000 +0800" stop="20261210020000 +0800" channel="FAST22.itvx">
+  <programme start="20261209140000 +0800" stop="20261210135900 +0800" channel="FAST22.itvx">
     <title lang="en">Space Live - Powered by Sen</title>
     <sub-title lang="en">Watch Live</sub-title>
     <desc lang="en">The world’s first continuous livestream of our planet. The new way to experience Earth.</desc>
@@ -1763,262 +1771,262 @@
     <episode-num system="onscreen">S1 E1</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
   </programme>
-  <programme start="20261209081800 +0800" stop="20261209091100 +0800" channel="FAST13.itvx">
+  <programme start="20261209233300 +0800" stop="20261210002800 +0800" channel="FAST13.itvx">
     <title lang="en">The Only Way is Essex</title>
-    <sub-title lang="en">S23,E2</sub-title>
-    <desc lang="en">After an eventful time in Sardinia, Myles tries to smooth things over in Essex. Yaz and Lockie’s continued bickering is hasn't escaped the notice of their friends and family. Gemma is on the hunt for new staff for her business.</desc>
+    <sub-title lang="en">S24,E8</sub-title>
+    <desc lang="en">After Amber's shock return, she's yet to confront Dan or Chloe, but the pair have unfinished business to sort first. Will Dan come clean?</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/2roGiP2lXYjDk5eqPbJtvs/feb5d0cc11ed601ed342f79429c2ac83/TOWIETV.png"/>
     <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S23 E2</episode-num>
-    <episode-num system="xmltv_ns">22.1.</episode-num>
+    <episode-num system="onscreen">S24 E8</episode-num>
+    <episode-num system="xmltv_ns">23.7.</episode-num>
   </programme>
-  <programme start="20261209091100 +0800" stop="20261209100500 +0800" channel="FAST13.itvx">
+  <programme start="20261210002800 +0800" stop="20261210012200 +0800" channel="FAST13.itvx">
     <title lang="en">The Only Way is Essex</title>
-    <sub-title lang="en">S23,E3</sub-title>
-    <desc lang="en">Battles start to brew between Essex's biggest power couples as Yaz and Lockie clash with Dan and Amber. What will happen when the couples come face to face at Essex-Fest.</desc>
+    <sub-title lang="en">S24,E9</sub-title>
+    <desc lang="en">Dan might have put his woman troubles to bed, but he's going to have to put in work if he wants to get things back on track with Diags.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/2roGiP2lXYjDk5eqPbJtvs/feb5d0cc11ed601ed342f79429c2ac83/TOWIETV.png"/>
     <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S23 E3</episode-num>
-    <episode-num system="xmltv_ns">22.2.</episode-num>
+    <episode-num system="onscreen">S24 E9</episode-num>
+    <episode-num system="xmltv_ns">23.8.</episode-num>
   </programme>
-  <programme start="20261209075800 +0800" stop="20261209095600 +0800" channel="FAST10.itvx">
-    <title lang="en">Revolver</title>
-    <desc lang="en">Jason Statham stars in Guy Ritchie's explosive action thriller. A recently released convict seeks revenge on the people who put him away.</desc>
+  <programme start="20261209222400 +0800" stop="20261210000700 +0800" channel="FAST10.itvx">
+    <title lang="en">Bring It On</title>
+    <desc lang="en">Kirsten Dunst stars in this cult comedy. A champion high school cheerleading squad discovers that its ex-captain has stolen all their best routines. Did they rip off their rivals?</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5dxkmYQbMIgzettppEwhjG/f4124bb1546c57d8acdd6f2f5ce5ba52/tbirdslogo-Recovered.png"/>
     <category lang="en">Film</category>
   </programme>
-  <programme start="20261209095600 +0800" stop="20261209115500 +0800" channel="FAST10.itvx">
-    <title lang="en">Lucky Number Slevin</title>
-    <desc lang="en">Mind-bending crime thriller - Josh Hartnett and Bruce Willis lead a starry cast. A case of mistaken identity lands Slevin between two NYC crime kings. Will the right guy go down?</desc>
+  <programme start="20261210000700 +0800" stop="20261210014600 +0800" channel="FAST10.itvx">
+    <title lang="en">Austin Powers: International Man Of Mystery</title>
+    <desc lang="en">Iconic 90s spy movie parody, written by and starring Mike Myers, alongside an all-star cast including Will Ferrell, Seth Green and Carrie Fisher. It's undeniably groovy, baby!</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5dxkmYQbMIgzettppEwhjG/f4124bb1546c57d8acdd6f2f5ce5ba52/tbirdslogo-Recovered.png"/>
     <category lang="en">Film</category>
   </programme>
-  <programme start="20261209084700 +0800" stop="20261209092700 +0800" channel="FAST17.itvx">
-    <title lang="en">Don't Hate the Playaz</title>
-    <sub-title lang="en">S4,E6</sub-title>
-    <desc lang="en">Jordan Stephens hosts as Maya Jama, Lady Leshurr and DJ Shortee Blitz are joined by Britain's Got Talent champion Axel Blake, Tiffany Calver, Harry Pinero and Yungen this time.</desc>
+  <programme start="20261209235200 +0800" stop="20261210002300 +0800" channel="FAST17.itvx">
+    <title lang="en">Mr Bean</title>
+    <sub-title lang="en">S1,E14 Hair by Mr. Bean of London</sub-title>
+    <desc lang="en">The blunderingly inept master of disaster goes for a haircut - but ends up styling the other customers' hair - and causes chaos at a school fun day.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4e4aO1OGl1QI5cx3EE6PCc/dd556e088b8e26c72f08e3b715508093/itv-comedy-logo.png"/>
-    <category lang="en">Entertainment</category>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S1 E14</episode-num>
+    <episode-num system="xmltv_ns">0.13.</episode-num>
+  </programme>
+  <programme start="20261210002300 +0800" stop="20261210004900 +0800" channel="FAST17.itvx">
+    <title lang="en">Rising Damp</title>
+    <sub-title lang="en">S1,E1 Rooksby</sub-title>
+    <desc lang="en">Pilot episode of the sitcom which first introduced the lascivious landlord Rigsby. Rigsby finds someone desperate enough to take his prize vacant room, but the letting is not entirely good news.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4e4aO1OGl1QI5cx3EE6PCc/dd556e088b8e26c72f08e3b715508093/itv-comedy-logo.png"/>
+    <category lang="en">Comedy</category>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261209225800 +0800" stop="20261210002900 +0800" channel="FAST16.itvx">
+    <title lang="en">That's Carry On</title>
+    <desc lang="en">Hilarious feature-length highlights compilation - Kenneth Williams &amp; Barbara Windsor lace up the laughs and unspool classic clips from 20 years' worth of Carry On films.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/Tvv19BUUJB1Dc0Vn1fxgW/1b71c943973e8659424487af75ff6b66/logo-itv-carryon2.png"/>
+    <category lang="en">Film</category>
+  </programme>
+  <programme start="20261210002900 +0800" stop="20261210020800 +0800" channel="FAST16.itvx">
+    <title lang="en">Carry On Doctor</title>
+    <desc lang="en">There's drama on the ward in this calamitous comedy. When a clumsy doctor is dismissed, his patients retaliate. Catch this beautifully remastered hit!</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/Tvv19BUUJB1Dc0Vn1fxgW/1b71c943973e8659424487af75ff6b66/logo-itv-carryon2.png"/>
+    <category lang="en">Film</category>
+  </programme>
+  <programme start="20261209235900 +0800" stop="20261210002200 +0800" channel="FAST6.itvx">
+    <title lang="en">Thunderbirds Are Go</title>
+    <sub-title lang="en">S1,E24 Touch &amp; Go</sub-title>
+    <desc lang="en">Scott and Virgil handle a rescue mission involving a mid-air plane collision while Kayo infiltrates the bunker with the help of Thunderbird Shadow.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/7cQcK18rZ9ssKtDsoDP47S/5fe8943093162cab6ff0e4caa063a089/ITVXKids.png"/>
+    <category lang="en">Childrens</category>
+    <episode-num system="onscreen">S1 E24</episode-num>
+    <episode-num system="xmltv_ns">0.23.</episode-num>
+  </programme>
+  <programme start="20261210002200 +0800" stop="20261210004600 +0800" channel="FAST6.itvx">
+    <title lang="en">Thunderbirds Are Go</title>
+    <sub-title lang="en">S1,E25 Undercover</sub-title>
+    <desc lang="en">An undercover sting operation involving Lady Penelope, Kayo and a heavily disguised Parker gets blown prematurely by the GDF.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/7cQcK18rZ9ssKtDsoDP47S/5fe8943093162cab6ff0e4caa063a089/ITVXKids.png"/>
+    <category lang="en">Childrens</category>
+    <episode-num system="onscreen">S1 E25</episode-num>
+    <episode-num system="xmltv_ns">0.24.</episode-num>
+  </programme>
+  <programme start="20261209233600 +0800" stop="20261210002900 +0800" channel="FAST20.itvx">
+    <title lang="en">Homicide Hunter</title>
+    <sub-title lang="en">S4,E5</sub-title>
+    <desc lang="en">Neighbours are stunned when Louis Matos and Colleen Johnson are gunned down for no apparent reason. After a series of false leads, Kenda locates a panic-stricken eyewitness.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5A5M9GwGzPXWq4pXR9NWOp/6fad6a774fb57da5de34ec677decdff2/1x1_tile.png"/>
+    <category lang="en">Factual</category>
+    <episode-num system="onscreen">S4 E5</episode-num>
+    <episode-num system="xmltv_ns">3.4.</episode-num>
+  </programme>
+  <programme start="20261210002900 +0800" stop="20261210012300 +0800" channel="FAST20.itvx">
+    <title lang="en">Homicide Hunter</title>
+    <sub-title lang="en">S4,E6</sub-title>
+    <desc lang="en">In the dead of night, a shooter rips through a home, leaving a grandmother disfigured, her 24 year old daughter dead, and a two year-old child clinging to life. Pursuing a convoluted trail Kenda comes face to face with a cold-blooded killer.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5A5M9GwGzPXWq4pXR9NWOp/6fad6a774fb57da5de34ec677decdff2/1x1_tile.png"/>
+    <category lang="en">Factual</category>
     <episode-num system="onscreen">S4 E6</episode-num>
     <episode-num system="xmltv_ns">3.5.</episode-num>
   </programme>
-  <programme start="20261209092700 +0800" stop="20261209100600 +0800" channel="FAST17.itvx">
-    <title lang="en">Don't Hate the Playaz</title>
-    <sub-title lang="en">S4,E7</sub-title>
-    <desc lang="en">Jordan Stephens, Maya Jama, Lady Seshurr and DJ Shortee Blitz are joined by Dami Hope, Indiyah Polack, Verona Rose and Arielle Free this time as A1 x J1 also perform.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4e4aO1OGl1QI5cx3EE6PCc/dd556e088b8e26c72f08e3b715508093/itv-comedy-logo.png"/>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S4 E7</episode-num>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-  </programme>
-  <programme start="20261209085400 +0800" stop="20261209103000 +0800" channel="FAST16.itvx">
-    <title lang="en">Carry On Abroad</title>
-    <desc lang="en">It’s holiday time for Sid, Joan and the rest of the ragtag bunch in this brilliant comedy. Descending on Elsbels resort, there's definitely something fishy about the staff.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/Tvv19BUUJB1Dc0Vn1fxgW/1b71c943973e8659424487af75ff6b66/logo-itv-carryon2.png"/>
-    <category lang="en">Film</category>
-  </programme>
-  <programme start="20261209103000 +0800" stop="20261209120500 +0800" channel="FAST16.itvx">
-    <title lang="en">Carry On Henry</title>
-    <desc lang="en">Sid James stars as the lecherous Henry VIII in this a period romp with the Carry On gang, newly remastered in HD.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/Tvv19BUUJB1Dc0Vn1fxgW/1b71c943973e8659424487af75ff6b66/logo-itv-carryon2.png"/>
-    <category lang="en">Film</category>
-  </programme>
-  <programme start="20261209090600 +0800" stop="20261209091700 +0800" channel="FAST6.itvx">
-    <title lang="en">The Rubbish World of Dave Spud</title>
-    <sub-title lang="en">S1,E7 Blinking 'Eck</sub-title>
-    <desc lang="en">The misadventures of underdog Dave Spud and his family. Betty wants a nice photo of Dave and Anna, but the camera that George uses happens to belong to Gran, and it's been cursed by an ancient mummy...</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/7cQcK18rZ9ssKtDsoDP47S/5fe8943093162cab6ff0e4caa063a089/ITVXKids.png"/>
-    <category lang="en">Childrens</category>
-    <episode-num system="onscreen">S1 E7</episode-num>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-  </programme>
-  <programme start="20261209091700 +0800" stop="20261209092900 +0800" channel="FAST6.itvx">
-    <title lang="en">The Rubbish World of Dave Spud</title>
-    <sub-title lang="en">S1,E8 Wishes</sub-title>
-    <desc lang="en">The misadventures of underdog Dave Spud and his family. If there were two things that Dave could wish for, it would be for Fuzzypeg to smell better and for Gran to be nicer... is getting what you want always a good thing?</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/7cQcK18rZ9ssKtDsoDP47S/5fe8943093162cab6ff0e4caa063a089/ITVXKids.png"/>
-    <category lang="en">Childrens</category>
-    <episode-num system="onscreen">S1 E8</episode-num>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-  </programme>
-  <programme start="20261209081900 +0800" stop="20261209091300 +0800" channel="FAST20.itvx">
-    <title lang="en">Homicide Hunter</title>
-    <sub-title lang="en">S3,E1</sub-title>
-    <desc lang="en">When a speeding truck crashes into a residential building, officers find the lifeless body of Michael Fast behind the wheel. But he didn't die in the wreck and he was shot point-blank in the temple.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5A5M9GwGzPXWq4pXR9NWOp/6fad6a774fb57da5de34ec677decdff2/1x1_tile.png"/>
-    <category lang="en">Factual</category>
-    <episode-num system="onscreen">S3 E1</episode-num>
-    <episode-num system="xmltv_ns">2.0.</episode-num>
-  </programme>
-  <programme start="20261209091300 +0800" stop="20261209100700 +0800" channel="FAST20.itvx">
-    <title lang="en">Homicide Hunter</title>
-    <sub-title lang="en">S3,E2</sub-title>
-    <desc lang="en">War hero Carl Taylor is beaten to death in the back of an empty semi truck, for no apparent reason. Lt Joe Kenda notices an unusual pattern in the victim’s head wounds.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5A5M9GwGzPXWq4pXR9NWOp/6fad6a774fb57da5de34ec677decdff2/1x1_tile.png"/>
-    <category lang="en">Factual</category>
-    <episode-num system="onscreen">S3 E2</episode-num>
-    <episode-num system="xmltv_ns">2.1.</episode-num>
-  </programme>
-  <programme start="20261209084400 +0800" stop="20261209101300 +0800" channel="FAST7.itvx">
-    <title lang="en">Grace</title>
-    <sub-title lang="en">S3,E3 Not Dead Yet</sub-title>
-    <desc lang="en">Crime drama. A shocking attack on the Brighton music scene and a gruesome discovery on a Sussex pig farm force Grace to split his team to solve the two mysteries.</desc>
+  <programme start="20261209233900 +0800" stop="20261210002400 +0800" channel="FAST7.itvx">
+    <title lang="en">Suspicion</title>
+    <sub-title lang="en">S1,E3 Strangers</sub-title>
+    <desc lang="en">Psychological mystery thriller series. The suspects return home and attempt to patch their lives back together - meanwhile, a surprising connection is revealed.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5QmuRQKMe5KbCjL970chzL/82f09f0d8896509c7410b1c2bd934fb7/itvSigned__1_.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S3 E3</episode-num>
-    <episode-num system="xmltv_ns">2.2.</episode-num>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
   </programme>
-  <programme start="20261209101300 +0800" stop="20261209114100 +0800" channel="FAST7.itvx">
-    <title lang="en">Grace</title>
-    <sub-title lang="en">S4,E1 Dead Man's Time</sub-title>
-    <desc lang="en">A vicious robbery in Brighton pulls Grace and Branson into a challenging enquiry involving the theft of antiques and the owner fighting for her life.</desc>
+  <programme start="20261210002400 +0800" stop="20261210011500 +0800" channel="FAST7.itvx">
+    <title lang="en">Suspicion</title>
+    <sub-title lang="en">S1,E4 The Devil You Know</sub-title>
+    <desc lang="en">Psychological mystery thriller series. Eddie teams up with Aadesh to clear their names, Natalie helps Vanessa and Scott in their quest, and Katherine faces pressure to tell the truth.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5QmuRQKMe5KbCjL970chzL/82f09f0d8896509c7410b1c2bd934fb7/itvSigned__1_.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S4 E1</episode-num>
-    <episode-num system="xmltv_ns">3.0.</episode-num>
-  </programme>
-  <programme start="20261209081300 +0800" stop="20261209091100 +0800" channel="FAST19.itvx">
-    <title lang="en">Space: 1999</title>
-    <sub-title lang="en">S1,E5 Death's Other Dominion</sub-title>
-    <desc lang="en">Intergalactic adventures of the Moonbase Alpha team. Commander Koenig and his colleagues speed through space and time into a chilling world of ice.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3154HA9RKzU4fBlqNYEus7/e48cd374000ce18d8ceee3bf3baee8eb/tbirdslogo.png"/>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S1 E5</episode-num>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-  </programme>
-  <programme start="20261209091100 +0800" stop="20261209101000 +0800" channel="FAST19.itvx">
-    <title lang="en">Space: 1999</title>
-    <sub-title lang="en">S1,E6 Voyager's Return</sub-title>
-    <desc lang="en">Grim danger emerges from the past. Moonbase is threatened with destruction from an unmanned spacecraft sent up from Earth many years earlier, with tragedy in its wake. Even worse lies ahead from outer space victims seeking revenge.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3154HA9RKzU4fBlqNYEus7/e48cd374000ce18d8ceee3bf3baee8eb/tbirdslogo.png"/>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S1 E6</episode-num>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-  </programme>
-  <programme start="20261209083500 +0800" stop="20261209092900 +0800" channel="FAST3.itvx">
-    <title lang="en">The Chase</title>
-    <sub-title lang="en">Episode 60</sub-title>
-    <desc lang="en">All that stands between Simon from Chesterfield, Claire from Altrincham, Buzz from Southend-on-Sea, Rosemary from Gloucester and thousands of pounds is a Chaser.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/1qjkPCSIfR1nYPYcLyKef2/dea8a504e77a4771ae0d07c7cfb8c351/TheChase.png"/>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S16 E60</episode-num>
-    <episode-num system="xmltv_ns">15.59.</episode-num>
-  </programme>
-  <programme start="20261209092900 +0800" stop="20261209102500 +0800" channel="FAST3.itvx">
-    <title lang="en">The Chase</title>
-    <sub-title lang="en">Episode 61</sub-title>
-    <desc lang="en">Bradley Walsh hosts the show where thousands of pounds are at stake - all that stands between Zulfi from Bolton, Mark from Deal, Imani from Leicester, Kelly from Cardiff and that money is the small matter of one of the country's finest quiz brains.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/1qjkPCSIfR1nYPYcLyKef2/dea8a504e77a4771ae0d07c7cfb8c351/TheChase.png"/>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S16 E61</episode-num>
-    <episode-num system="xmltv_ns">15.60.</episode-num>
-  </programme>
-  <programme start="20261209081900 +0800" stop="20261209091200 +0800" channel="FAST5.itvx">
-    <title lang="en">Coastal Africa</title>
-    <sub-title lang="en">S1,E4</sub-title>
-    <desc lang="en">On the southern coast of Africa lies Algoa Bay--a protected refuge for the continent's only penguin species. Join the penguins in their quest for survival as they brave unforgiving elements to build an unlikely marine community.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4xICGB849oEi7Nop3SWlgr/94c367d324b5428549977cc799c353ea/ITV_NatureTime_Lockup2__1_.png"/>
-    <category lang="en">Wildlife</category>
     <episode-num system="onscreen">S1 E4</episode-num>
     <episode-num system="xmltv_ns">0.3.</episode-num>
   </programme>
-  <programme start="20261209091200 +0800" stop="20261209100900 +0800" channel="FAST5.itvx">
-    <title lang="en">Dogs with Extraordinary Jobs</title>
-    <sub-title lang="en">S1,E4</sub-title>
-    <desc lang="en">A blind woman has found a new lease on life thanks to her canine running mate, a Jack Russell works as a super-nanny to a surprising array of species, and a team of dogs in Kenya are on daily patrol protecting endangered rhinos from poachers.</desc>
+  <programme start="20261209235000 +0800" stop="20261210004600 +0800" channel="FAST19.itvx">
+    <title lang="en">Thunderbirds</title>
+    <sub-title lang="en">S1,E20 Move - And You're Dead</sub-title>
+    <desc lang="en">After Alan wins Parola Sands motor race, his rival Victor Gomez develops a grudge.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3154HA9RKzU4fBlqNYEus7/e48cd374000ce18d8ceee3bf3baee8eb/tbirdslogo.png"/>
+    <category lang="en">Childrens</category>
+    <episode-num system="onscreen">S1 E20</episode-num>
+    <episode-num system="xmltv_ns">0.19.</episode-num>
+  </programme>
+  <programme start="20261210004600 +0800" stop="20261210014300 +0800" channel="FAST19.itvx">
+    <title lang="en">Thunderbirds</title>
+    <sub-title lang="en">S1,E24 Martian Invasion</sub-title>
+    <desc lang="en">The Hood forces an unwitting Kyrano into immoblising Thunderbird 1's photodetector.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3154HA9RKzU4fBlqNYEus7/e48cd374000ce18d8ceee3bf3baee8eb/tbirdslogo.png"/>
+    <category lang="en">Childrens</category>
+    <episode-num system="onscreen">S1 E24</episode-num>
+    <episode-num system="xmltv_ns">0.23.</episode-num>
+  </programme>
+  <programme start="20261209231200 +0800" stop="20261210000700 +0800" channel="FAST3.itvx">
+    <title lang="en">The Chase</title>
+    <sub-title lang="en">Episode 79</sub-title>
+    <desc lang="en">Bradley Walsh hosts as all that stands between Kane from Uxbridge, Harry from Bangor, Kelly from Norwich, Chloe originally from Corby and thousands of pounds is one of the country's finest quiz brains.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/1qjkPCSIfR1nYPYcLyKef2/dea8a504e77a4771ae0d07c7cfb8c351/TheChase.png"/>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S16 E79</episode-num>
+    <episode-num system="xmltv_ns">15.78.</episode-num>
+  </programme>
+  <programme start="20261210000700 +0800" stop="20261210010200 +0800" channel="FAST3.itvx">
+    <title lang="en">The Chase</title>
+    <sub-title lang="en">Episode 80</sub-title>
+    <desc lang="en">Josh from Surrey, Lorraine from Glasgow, Bryony from Warrington and Christopher from Leicester hope that they can beat a Chaser together and leave with thousands of pounds.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/1qjkPCSIfR1nYPYcLyKef2/dea8a504e77a4771ae0d07c7cfb8c351/TheChase.png"/>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S16 E80</episode-num>
+    <episode-num system="xmltv_ns">15.79.</episode-num>
+  </programme>
+  <programme start="20261209231300 +0800" stop="20261210000800 +0800" channel="FAST5.itvx">
+    <title lang="en">Arabian Seas</title>
+    <sub-title lang="en">S1,E1</sub-title>
+    <desc lang="en">The seas are alive with carnivores. Meet the sharks and rays who patrol the coral reefs, hunting down their prey. Learn about toxic fish who disguise themselves to ambush the unwary, and armoured predators who devour vulnerable targets.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4xICGB849oEi7Nop3SWlgr/94c367d324b5428549977cc799c353ea/ITV_NatureTime_Lockup2__1_.png"/>
     <category lang="en">Wildlife</category>
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261210000800 +0800" stop="20261210010300 +0800" channel="FAST5.itvx">
+    <title lang="en">Arabian Seas</title>
+    <sub-title lang="en">S1,E2</sub-title>
+    <desc lang="en">Arabia’s coral reefs are home to some of nature’s most impressive illusionists. Creatures can pulsate with colour, transform in the blink of an eye, or perform riveting displays of showmanship. Because in these dangerous waters, disguise is crucial.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4xICGB849oEi7Nop3SWlgr/94c367d324b5428549977cc799c353ea/ITV_NatureTime_Lockup2__1_.png"/>
+    <category lang="en">Wildlife</category>
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261209234700 +0800" stop="20261210001600 +0800" channel="FAST14.itvx">
+    <title lang="en">Classic Coronation Street</title>
+    <sub-title lang="en">23/12/85 - Alf and Audrey's Big Day</sub-title>
+    <desc lang="en">Audrey Potter takes the plunge to become a married woman for the first time.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/1bela7cOFKhS1g04hqgkb1/f60bf4338ead7abc2f06c9706285e27f/1x1_logo.png"/>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S26 E102</episode-num>
+    <episode-num system="xmltv_ns">25.101.</episode-num>
+  </programme>
+  <programme start="20261210001600 +0800" stop="20261210004300 +0800" channel="FAST14.itvx">
+    <title lang="en">Classic Coronation Street</title>
+    <sub-title lang="en">12/04/13 - Sunita's Funeral</sub-title>
+    <desc lang="en">Karl feels compelled to confess the truth on the day of Sunita's funeral.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/1bela7cOFKhS1g04hqgkb1/f60bf4338ead7abc2f06c9706285e27f/1x1_logo.png"/>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S54 E71</episode-num>
+    <episode-num system="xmltv_ns">53.70.</episode-num>
+  </programme>
+  <programme start="20261209231600 +0800" stop="20261210001100 +0800" channel="FAST4.itvx">
+    <title lang="en">Wheel of Fortune</title>
+    <sub-title lang="en">S1,E4</sub-title>
+    <desc lang="en">Graham Norton hosts as engineer John, safeguarding coordinator Roxy, and content writer Lewis all try to claim a possible 50,000 pounds by spinning the Wheel and solving puzzles.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/keA8ygf8d4v92gpRfHmzu/1c7835b0622ebe65e787670d872b2d39/logo-itv-satnight.png"/>
+    <category lang="en">Entertainment</category>
     <episode-num system="onscreen">S1 E4</episode-num>
     <episode-num system="xmltv_ns">0.3.</episode-num>
   </programme>
-  <programme start="20261209082600 +0800" stop="20261209092500 +0800" channel="FAST14.itvx">
-    <title lang="en">Classic Coronation Street</title>
-    <sub-title lang="en">08/12/95 - Raquel's Second Choice</sub-title>
-    <desc lang="en">Another rejection by Des sends a devastated Raquel into dependable Curly's arms.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/1bela7cOFKhS1g04hqgkb1/f60bf4338ead7abc2f06c9706285e27f/1x1_logo.png"/>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S36 E147</episode-num>
-    <episode-num system="xmltv_ns">35.146.</episode-num>
-  </programme>
-  <programme start="20261209092500 +0800" stop="20261209095500 +0800" channel="FAST14.itvx">
-    <title lang="en">Classic Coronation Street</title>
-    <sub-title lang="en">23/06/75 - High Spirits at the Rovers</sub-title>
-    <desc lang="en">Ray, Len, Alf and Eddie help themselves to the booze in the Rovers.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/1bela7cOFKhS1g04hqgkb1/f60bf4338ead7abc2f06c9706285e27f/1x1_logo.png"/>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S16 E48</episode-num>
-    <episode-num system="xmltv_ns">15.47.</episode-num>
-  </programme>
-  <programme start="20261209085300 +0800" stop="20261209094700 +0800" channel="FAST4.itvx">
-    <title lang="en">Lingo</title>
+  <programme start="20261210001100 +0800" stop="20261210010600 +0800" channel="FAST4.itvx">
+    <title lang="en">Wheel of Fortune</title>
     <sub-title lang="en">S1,E5</sub-title>
-    <desc lang="en">Seeking success in this episode are multilingual Lina and her boyfriend Brad from Dartford, competitive mother and daughter Anne and Lily, and East London couple Natalie and Andy.</desc>
+    <desc lang="en">Graham Norton welcomes three new players - business strategist Mubeen, theatre technician Emma, and ambulance controller Paddy - as they face off for the chance to win 50,000 pounds.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/keA8ygf8d4v92gpRfHmzu/1c7835b0622ebe65e787670d872b2d39/logo-itv-satnight.png"/>
     <category lang="en">Entertainment</category>
     <episode-num system="onscreen">S1 E5</episode-num>
     <episode-num system="xmltv_ns">0.4.</episode-num>
   </programme>
-  <programme start="20261209094700 +0800" stop="20261209104200 +0800" channel="FAST4.itvx">
-    <title lang="en">Lingo</title>
-    <sub-title lang="en">S1,E6</sub-title>
-    <desc lang="en">Playing against each other in this episode are married couple Di and Andy, Deborah and her husband Hong, and brother and sister Doug and Maria.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/keA8ygf8d4v92gpRfHmzu/1c7835b0622ebe65e787670d872b2d39/logo-itv-satnight.png"/>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S1 E6</episode-num>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-  </programme>
-  <programme start="20261209084300 +0800" stop="20261209093500 +0800" channel="FAST9.itvx">
+  <programme start="20261209231100 +0800" stop="20261210000900 +0800" channel="FAST9.itvx">
     <title lang="en">Love Island</title>
-    <sub-title lang="en">S9,E51</sub-title>
-    <desc lang="en">The Islanders learn that the public have been voting for them, but who is at risk of being dumped from the Villa?</desc>
+    <sub-title lang="en">S10,E9</sub-title>
+    <desc lang="en">The two new Bombshells cause a stir after their arrival - there's kissing, jealousy, and lots more date picking. Then a text comes in and there's then one final cliffhanger...</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3itg2dJFj2WLT35tUhfA1K/72d79a4c9ccfdf6ef626c8b5d5ff0a0e/LoveIsland.png"/>
     <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S9 E51</episode-num>
-    <episode-num system="xmltv_ns">8.50.</episode-num>
+    <episode-num system="onscreen">S10 E9</episode-num>
+    <episode-num system="xmltv_ns">9.8.</episode-num>
   </programme>
-  <programme start="20261209093500 +0800" stop="20261209102900 +0800" channel="FAST9.itvx">
+  <programme start="20261210000900 +0800" stop="20261210011400 +0800" channel="FAST9.itvx">
     <title lang="en">Love Island</title>
-    <sub-title lang="en">S9,E52</sub-title>
-    <desc lang="en">There are some new arrivals at the Villa... but they are babies and not Bombshells! How will the Islanders get on as they're thrust into parenthood?</desc>
+    <sub-title lang="en">S10,E10</sub-title>
+    <desc lang="en">As two Islanders are left single at the recoupling, the saved Islanders have to decide who is going to leave - meanwhile, someone decides to spend the night sleeping outside. Awks!</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3itg2dJFj2WLT35tUhfA1K/72d79a4c9ccfdf6ef626c8b5d5ff0a0e/LoveIsland.png"/>
     <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S9 E52</episode-num>
-    <episode-num system="xmltv_ns">8.51.</episode-num>
+    <episode-num system="onscreen">S10 E10</episode-num>
+    <episode-num system="xmltv_ns">9.9.</episode-num>
   </programme>
-  <programme start="20261209080600 +0800" stop="20261209095100 +0800" channel="FAST12.itvx">
+  <programme start="20261209235500 +0800" stop="20261210014100 +0800" channel="FAST12.itvx">
     <title lang="en">Midsomer Murders</title>
-    <sub-title lang="en">S14,E8 A Rare Bird</sub-title>
-    <desc lang="en">When a keen birdwatcher is killed, Barnaby and Jones go to investigate. Was the man's obsession with ornithology to blame, or something more sinister?</desc>
+    <sub-title lang="en">S16,E3 Wild Harvest</sub-title>
+    <desc lang="en">When farmer Martin Strickland is covered in truffle oil and mauled to death by a wild boar, the investigation leads to Wyvern House restaurant and its tyrannical chef.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/2Je2uvxSQQMnM7alo6956p/c171dc2158472333b566d3e16c383482/MidsomerMurders.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S14 E8</episode-num>
-    <episode-num system="xmltv_ns">13.7.</episode-num>
+    <episode-num system="onscreen">S16 E3</episode-num>
+    <episode-num system="xmltv_ns">15.2.</episode-num>
   </programme>
-  <programme start="20261209095100 +0800" stop="20261209113700 +0800" channel="FAST12.itvx">
+  <programme start="20261210014100 +0800" stop="20261210032600 +0800" channel="FAST12.itvx">
     <title lang="en">Midsomer Murders</title>
-    <sub-title lang="en">S15,E1 The Dark Rider</sub-title>
-    <desc lang="en">Barnaby and Jones investigate when the appearance of a headless horseman at Quitewell Hall foreshadows a number of deaths among an aristocratic family.</desc>
+    <sub-title lang="en">S16,E4 The Flying Club</sub-title>
+    <desc lang="en">June Whitfield guest stars. When a body drops out of a plane and is discovered in a reservoir, Barnaby and Nelson find that the world of stunt pilots hides many dark secrets.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/2Je2uvxSQQMnM7alo6956p/c171dc2158472333b566d3e16c383482/MidsomerMurders.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S15 E1</episode-num>
-    <episode-num system="xmltv_ns">14.0.</episode-num>
+    <episode-num system="onscreen">S16 E4</episode-num>
+    <episode-num system="xmltv_ns">15.3.</episode-num>
   </programme>
-  <programme start="20261209074700 +0800" stop="20261209093200 +0800" channel="FAST2.itvx">
+  <programme start="20261209233500 +0800" stop="20261210012000 +0800" channel="FAST2.itvx">
     <title lang="en">Vera</title>
-    <sub-title lang="en">S3,E1 Castles in the Air</sub-title>
-    <desc lang="en">DCI Vera Stanhope investigates the brutal murder of a young physiotherapist gunned down at a luxury country retreat.</desc>
+    <sub-title lang="en">S5,E2 Old Wounds</sub-title>
+    <desc lang="en">When the remains of a teenage girl are found half-buried in a Northumberland wood, Vera and her team find themselves investigating a 30-year-old mystery.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/28u2JWDVeus5FJeXDmLFH/1fa4e4cbb57926639cc9fc633aa22cde/Vera.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S3 E1</episode-num>
-    <episode-num system="xmltv_ns">2.0.</episode-num>
+    <episode-num system="onscreen">S5 E2</episode-num>
+    <episode-num system="xmltv_ns">4.1.</episode-num>
   </programme>
-  <programme start="20261209093200 +0800" stop="20261209111600 +0800" channel="FAST2.itvx">
+  <programme start="20261210012000 +0800" stop="20261210030600 +0800" channel="FAST2.itvx">
     <title lang="en">Vera</title>
-    <sub-title lang="en">S3,E2 Poster Child</sub-title>
-    <desc lang="en">Detective drama series. DCI Vera Stanhope and her team must race against time to track down the killer of a respected surgeon and save his abducted teenage daughters.</desc>
+    <sub-title lang="en">S5,E3 Muddy Waters</sub-title>
+    <desc lang="en">DCI Vera Stanhope and her team investigate the mysterious death of an unidentified man, found floating in the slurry pit of a remote farm.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/28u2JWDVeus5FJeXDmLFH/1fa4e4cbb57926639cc9fc633aa22cde/Vera.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S3 E2</episode-num>
-    <episode-num system="xmltv_ns">2.1.</episode-num>
+    <episode-num system="onscreen">S5 E3</episode-num>
+    <episode-num system="xmltv_ns">4.2.</episode-num>
   </programme>
 </tv>
