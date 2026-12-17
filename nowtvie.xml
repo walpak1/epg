@@ -3740,7 +3740,7 @@
   <programme start="20261218140000 +0800" stop="20261218150000 +0800" channel="SkySciFi.ie">
     <title lang="en">Most Haunted</title>
     <desc lang="en">[S06E11] Arreton Manor: Entertainment series following Yvette Fielding and a team of paranormal experts as they spend 24 hours in Britain and Ireland's most haunted locations.</desc>
-    <icon src="https://pixel.disco.nowtv.com/uuid/ed48981b-8333-3d04-86b6-57bef2009269/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=52d195e4-432c-3324-8d79-9eabf529f883" />
+    <icon src="https://pixel.disco.nowtv.com/uuid/ed48981b-8333-3d04-86b6-57bef2009269/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=ab4eb447-a546-3e77-9e54-f91af77bcbae" />
   </programme>
   <programme start="20261218150000 +0800" stop="20261218160000 +0800" channel="SkySciFi.ie">
     <title lang="en">Most Haunted</title>
@@ -7260,7 +7260,7 @@
   <programme start="20261218040000 +0800" stop="20261218050000 +0800" channel="SkySportsGolf.ie">
     <title lang="en">New: Women's Open Official Film</title>
     <desc lang="en">The official film of the 2026 Women's Open - the 50th staging of the competition - held at Royal Lytham and St Annes Golf Club.</desc>
-    <icon src="https://pixel.disco.nowtv.com/uuid/dc84fc40-551b-3936-b21d-7093f48e0ce2/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=c8df2eaf-40e1-348f-ad72-d48d724cba40" />
+    <icon src="https://pixel.disco.nowtv.com/uuid/e9152821-37e4-314e-a149-126d461689b9/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=f186d5f4-ee0f-3e0d-ae54-74b5e471cd17" />
   </programme>
   <programme start="20261218050000 +0800" stop="20261218060000 +0800" channel="SkySportsGolf.ie">
     <title lang="en">Open Championship Film 2026</title>
@@ -13587,15 +13587,20 @@
     <desc lang="en">[S2026E15] All the best moments from matchday 15 of Serie A, including Como v Bologna, Inter v Torino, Napoli v Milan, Juventus v Monza, and Lazio v Roma.</desc>
     <icon src="https://pixel.disco.nowtv.com/uuid/30d45338-5b59-3d1a-9d50-90236e99e0ee/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=a0f8fec6-f066-3214-b325-de5dd2f6db43" />
   </programme>
-  <programme start="20261217030000 +0800" stop="20261217050000 +0800" channel="TNTSports1.ie">
+  <programme start="20261217030000 +0800" stop="20261217053000 +0800" channel="TNTSports1.ie">
     <title lang="en">Live Snooker: Scottish Open</title>
     <desc lang="en">John Higgins has the home crowd behind him in Edinburgh as he takes on Fan Zhengyi in the second round, after both players won 4-0 in the first round.</desc>
     <icon src="https://pixel.disco.nowtv.com/uuid/60a77635-cbf2-32b7-8668-ca0726e77c80/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=acfd1177-e758-3581-aa4a-ff6888289a03" />
   </programme>
-  <programme start="20261217050000 +0800" stop="20261217070000 +0800" channel="TNTSports1.ie">
+  <programme start="20261217053000 +0800" stop="20261217064500 +0800" channel="TNTSports1.ie">
     <title lang="en">Live Snooker: Scottish Open</title>
     <desc lang="en">Former world champion Zhao Xintong takes on Wales' Liam Davies in the second round in Edinburgh, after the 20-year-old knocked out Joe O'Connor 4-2.</desc>
     <icon src="https://pixel.disco.nowtv.com/uuid/6780f427-7290-325b-970c-fc70268061c2/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=acfd1177-e758-3581-aa4a-ff6888289a03" />
+  </programme>
+  <programme start="20261217064500 +0800" stop="20261217070000 +0800" channel="TNTSports1.ie">
+    <title lang="en">The Breakdown: Mauricio Pochettino</title>
+    <desc lang="en">Mauricio Pochettino talks to Owen Hargreaves about his tenure at Manchester United so far.</desc>
+    <icon src="https://pixel.disco.nowtv.com/pcms/e19fa5a4-d815-11ef-ba51-abe783309f79/LAND_16_9?proposition=NOWOTT&amp;language=en-GB&amp;versionId=cfbbc284-bfd8-5803-81b5-36e566b92068" />
   </programme>
   <programme start="20261217070000 +0800" stop="20261217073000 +0800" channel="TNTSports1.ie">
     <title lang="en">ILT20 Highlights</title>
@@ -14007,15 +14012,10 @@
     <desc lang="en">The men's Nordic combined World Cup heads to Ramsau, where a 10km mass start cross-country race comes first before the HS98 jump decides the final order.</desc>
     <icon src="https://pixel.disco.nowtv.com/uuid/537c051a-bcbf-395a-ad50-937119bdbf96/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=c2acf94f-161c-3f10-a667-daa656a67ec5" />
   </programme>
-  <programme start="20261216220000 +0800" stop="20261217021500 +0800" channel="TNTSports3.ie">
+  <programme start="20261216220000 +0800" stop="20261217024500 +0800" channel="TNTSports3.ie">
     <title lang="en">Live ILT20: Giants v Abu Dhabi</title>
     <desc lang="en">Table-toppers Gulf Giants face Abu Dhabi Knight Riders, with the winners going straight through to the ILT20 final and the losers getting a second chance in the second qualifier.</desc>
     <icon src="https://pixel.disco.nowtv.com/uuid/4b47bb6c-d696-3b78-b90d-3b2d094dee2d/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=a161bdaa-1f48-361d-ac92-20f46e204b9b" />
-  </programme>
-  <programme start="20261217021500 +0800" stop="20261217024500 +0800" channel="TNTSports3.ie">
-    <title lang="en">UEFA Champions League Magazine</title>
-    <desc lang="en">[S26E15] We explore an extraordinary 24 hours in the life of Arsenal's Gabriel Magalhaes. Plus, rapper and Gunners fan Tinie Tempah heads to the Emirates for the visit of Real Madrid.</desc>
-    <icon src="https://pixel.disco.nowtv.com/uuid/f3f3ac9d-eafa-3ebb-9f36-80ee2ea24499/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=db1be51f-1eea-3e67-9de3-375c36b9cdfd" />
   </programme>
   <programme start="20261217024500 +0800" stop="20261217034500 +0800" channel="TNTSports3.ie">
     <title lang="en">Exeter Women v Harlequins Women</title>
@@ -14152,12 +14152,12 @@
     <desc lang="en">[S26E50] The best bits from TNT Sports over the last week, including exclusive interviews, top action, and more.</desc>
     <icon src="https://pixel.disco.nowtv.com/uuid/2955a674-e90f-39ea-814d-bb9d40f097b8/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=f8aeea23-7379-3d1d-b4df-a53b2520a568" />
   </programme>
-  <programme start="20261217194500 +0800" stop="20261217200000 +0800" channel="TNTSports3.ie">
+  <programme start="20261217194500 +0800" stop="20261217201500 +0800" channel="TNTSports3.ie">
     <title lang="en">PL Stories: Hall of Fame</title>
     <desc lang="en">[S06E29] PL Stories takes to the red carpet for a special evening celebrating the Premier League Hall of Fame, as two new inductees are welcomed into one of football's most exclusive clubs.</desc>
     <icon src="https://pixel.disco.nowtv.com/uuid/50ad62dd-4bbe-3e37-b10d-fac42fe794d7/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=2ca753a1-7f87-31d0-83ad-43249023fc44" />
   </programme>
-  <programme start="20261217200000 +0800" stop="20261217220000 +0800" channel="TNTSports3.ie">
+  <programme start="20261217201500 +0800" stop="20261217220000 +0800" channel="TNTSports3.ie">
     <title lang="en">Live: Snowboard World Cup</title>
     <desc lang="en">The world's top alpine snowboarders go head-to-head on the Pra di Tori slope at Carezza, as men and women contest parallel giant slalom in the Dolomites.</desc>
     <icon src="https://pixel.disco.nowtv.com/uuid/b2bbf74d-5ff6-3127-89fa-41d7155769e7/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=488bbd24-2212-3c71-9328-866977b6341d" />
@@ -14272,27 +14272,22 @@
     <desc lang="en">Action from the International League T20, a 20-over cricket tournament in the United Arab Emirates.</desc>
     <icon src="https://pixel.disco.nowtv.com/uuid/0d0ce486-74f4-34bf-a7be-2328f0f99c4d/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=3d993603-4098-3963-9365-3259436fecc5" />
   </programme>
-  <programme start="20261216230000 +0800" stop="20261217010000 +0800" channel="TNTSports4.ie">
+  <programme start="20261216230000 +0800" stop="20261217013000 +0800" channel="TNTSports4.ie">
     <title lang="en">Live Snooker: Scottish Open</title>
     <desc lang="en">World number eight Kyren Wilson, who won the Northern Ireland Open and the International Championship earlier this season, takes on Hossein Vafaei in the second round in Edinburgh.</desc>
     <icon src="https://pixel.disco.nowtv.com/uuid/5bab10b2-209e-385c-ac9c-279697dab494/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=acfd1177-e758-3581-aa4a-ff6888289a03" />
-  </programme>
-  <programme start="20261217010000 +0800" stop="20261217013000 +0800" channel="TNTSports4.ie">
-    <title lang="en">Rolex Spirit of Yachting</title>
-    <desc lang="en">A behind-the-scenes look at the 2026 Rolex SailGP Championship, as 13 national teams battled for glory.</desc>
-    <icon src="https://pixel.disco.nowtv.com/uuid/14923cac-ea85-3b54-8e97-7be0bea8ea87/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=914b79e5-a791-3a5f-b35f-bfd736474982" />
   </programme>
   <programme start="20261217013000 +0800" stop="20261217030000 +0800" channel="TNTSports4.ie">
     <title lang="en">Ultimate Pool</title>
     <desc lang="en">Action from the last 16 of the 36Vegas Mixed Pairs as teenage sensation Jaden Billingham enters alongside returning multiple UP Champion Kirsty-Lee Davies.</desc>
     <icon src="https://pixel.disco.nowtv.com/uuid/407f5283-f91c-3087-a1ca-deda209f5853/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=755c00f5-ace3-370f-b35c-bd6e66ceeb5e" />
   </programme>
-  <programme start="20261217030000 +0800" stop="20261217050000 +0800" channel="TNTSports4.ie">
+  <programme start="20261217030000 +0800" stop="20261217053000 +0800" channel="TNTSports4.ie">
     <title lang="en">Live Snooker: Scottish Open</title>
     <desc lang="en">John Higgins has the home crowd behind him in Edinburgh as he takes on Fan Zhengyi in the second round, after both players won 4-0 in the first round.</desc>
     <icon src="https://pixel.disco.nowtv.com/uuid/60a77635-cbf2-32b7-8668-ca0726e77c80/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=acfd1177-e758-3581-aa4a-ff6888289a03" />
   </programme>
-  <programme start="20261217050000 +0800" stop="20261217070000 +0800" channel="TNTSports4.ie">
+  <programme start="20261217053000 +0800" stop="20261217070000 +0800" channel="TNTSports4.ie">
     <title lang="en">Live Snooker: Scottish Open</title>
     <desc lang="en">Former world champion Zhao Xintong takes on Wales' Liam Davies in the second round in Edinburgh, after the 20-year-old knocked out Joe O'Connor 4-2.</desc>
     <icon src="https://pixel.disco.nowtv.com/uuid/6780f427-7290-325b-970c-fc70268061c2/16-9?territory=GB&amp;proposition=NOWOTT&amp;version=acfd1177-e758-3581-aa4a-ff6888289a03" />
