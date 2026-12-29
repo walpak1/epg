@@ -1602,15 +1602,6 @@
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4e4aO1OGl1QI5cx3EE6PCc/dd556e088b8e26c72f08e3b715508093/itv-comedy-logo.png"/>
     <category lang="en">Film</category>
   </programme>
-  <programme start="20261229180900 +0800" stop="20261229182000 +0800" channel="FAST6.itvx">
-    <title lang="en">Bob the Builder</title>
-    <sub-title lang="en">S2,E37 Bricks and Mortar</sub-title>
-    <desc lang="en">CGI-animated adventures. Bob saves the day when Leo gets a bricklaying job wrong, and Muck hopes that he can get a certificate for cleaning up Bob's yard.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/7cQcK18rZ9ssKtDsoDP47S/5fe8943093162cab6ff0e4caa063a089/ITVXKids.png"/>
-    <category lang="en">Childrens</category>
-    <episode-num system="onscreen">S2 E37</episode-num>
-    <episode-num system="xmltv_ns">1.36.</episode-num>
-  </programme>
   <programme start="20261229182000 +0800" stop="20261229183200 +0800" channel="FAST6.itvx">
     <title lang="en">Bob the Builder</title>
     <sub-title lang="en">S2,E38 Scoop's Scoops</sub-title>
@@ -1619,6 +1610,15 @@
     <category lang="en">Childrens</category>
     <episode-num system="onscreen">S2 E38</episode-num>
     <episode-num system="xmltv_ns">1.37.</episode-num>
+  </programme>
+  <programme start="20261229183200 +0800" stop="20261229184400 +0800" channel="FAST6.itvx">
+    <title lang="en">Bob the Builder</title>
+    <sub-title lang="en">S2,E39 Hoist Away</sub-title>
+    <desc lang="en">CGI-animated adventures of the popular builder and his friends. Bob is building a boat repair workshop for Curtis when Leo and Scoop mix up the wires on a crane and cause trouble.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/7cQcK18rZ9ssKtDsoDP47S/5fe8943093162cab6ff0e4caa063a089/ITVXKids.png"/>
+    <category lang="en">Childrens</category>
+    <episode-num system="onscreen">S2 E39</episode-num>
+    <episode-num system="xmltv_ns">1.38.</episode-num>
   </programme>
   <programme start="20261229140000 +0800" stop="20261230135900 +0800" channel="FAST22.itvx">
     <title lang="en">Space Live - Powered by Sen</title>
