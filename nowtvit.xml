@@ -279,10 +279,15 @@
     <desc lang="it">Telegiornale in diretta. I giornali di oggi, lo Sport, il Meteo.</desc>
     <icon src="https://pixel.disco.nowtv.it/uuid/979c37b2-0b52-3353-912a-5a7f44e8116f/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=abcc889f-f9de-36b8-8fe3-3a48a3dfb913" />
   </programme>
+  <programme start="20261229170000 +0800" stop="20261229173000 +0800" channel="SkyTG24.it">
+    <title lang="it">TG24 mezz'ora</title>
+    <desc lang="it">Telegiornale in diretta. I giornali di oggi, lo Sport, il Meteo.</desc>
+    <icon src="https://pixel.disco.nowtv.it/uuid/979c37b2-0b52-3353-912a-5a7f44e8116f/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=abcc889f-f9de-36b8-8fe3-3a48a3dfb913" />
+  </programme>
   <programme start="20261229173000 +0800" stop="20261229180000 +0800" channel="SkyTG24.it">
-    <title lang="it">Sky Cube: Cosa c'e' da sapere</title>
-    <desc lang="it">[S01E188] S2026 Ep188 Sky Cube 28/12/2026 - Un appuntamento quotidiano con la redazione di Sky TG24: un tema al giorno, tra le notizie piu' rilevanti, per leggere l'attualita'.</desc>
-    <icon src="https://pixel.disco.nowtv.it/uuid/ce703a5a-a358-33fb-8af7-203c28f6f309/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=1f0f0304-7077-39ae-b1e8-a603b64e14dc" />
+    <title lang="it">TG24 mezz'ora</title>
+    <desc lang="it">Telegiornale in diretta. I giornali di oggi, lo Sport, il Meteo.</desc>
+    <icon src="https://pixel.disco.nowtv.it/uuid/979c37b2-0b52-3353-912a-5a7f44e8116f/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=abcc889f-f9de-36b8-8fe3-3a48a3dfb913" />
   </programme>
   <programme start="20261229180000 +0800" stop="20261229183000 +0800" channel="SkyTG24.it">
     <title lang="it">TG24 mezz'ora</title>
@@ -660,9 +665,9 @@
     <icon src="https://pixel.disco.nowtv.it/uuid/d4b0aec6-a8c5-3491-811d-5173bb287915/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=7bc49f54-2fc1-3d43-87fa-44bbcbbe51e5" />
   </programme>
   <programme start="20261229180000 +0800" stop="20261229183000 +0800" channel="SkySport24.it">
-    <title lang="it">Speciale Globe Soccer 29/12/2026</title>
-    <desc lang="it">Speciale Globe Soccer 29/12/2026</desc>
-    <icon src="https://pixel.disco.nowtv.it/pcms/e5320046-eecb-11ef-bcaf-db585372be80/LAND_16_9?proposition=NOWOTT&amp;language=it-IT&amp;versionId=b65ef130-bcc7-5ded-a024-163fb0497219" />
+    <title lang="it">Speciale Globe Soccer</title>
+    <desc lang="it">Speciale Globe Soccer</desc>
+    <icon src="https://pixel.disco.nowtv.it/uuid/b50b3ac6-bc5b-3d0f-82a8-7c1f6673df92/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=6ff750c1-993b-374a-959f-7775dc29baab" />
   </programme>
   <programme start="20261229183000 +0800" stop="20261229190000 +0800" channel="SkySport24.it">
     <title lang="it">Euro Show</title>
@@ -695,9 +700,9 @@
     <icon src="https://pixel.disco.nowtv.it/uuid/4e953ff4-0985-3497-9342-2cf3054a68d5/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=7d50557c-b9c7-3bd4-9eb1-bbc6acf9b187" />
   </programme>
   <programme start="20261229213000 +0800" stop="20261229220000 +0800" channel="SkySport24.it">
-    <title lang="it">Regine D'inghilterra Le Italiane In Wsl</title>
-    <desc lang="it">Aurora Galli, Giulia Dragoni, Elena Linari e Rita Guarino ci hanno raccontato la loro vita in Inghilterra e l'orgoglio di essere protagoniste nella Women's Super League.</desc>
-    <icon src="https://pixel.disco.nowtv.it/uuid/a1cd662c-bd8f-31fa-90ca-6b3795ee2062/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=eac4315e-7d70-30ca-852d-309484b1d906" />
+    <title lang="it">Kampione Discover Kimi</title>
+    <desc lang="it">[S01E03] La sensazionale cavalcata mondiale di Antonelli: partito senza i favori del pronostico, riesce a dominare la stagione e riportare all'Italia un titolo che mancava da 73 anni.</desc>
+    <icon src="https://pixel.disco.nowtv.it/uuid/5589c0ef-e24b-34f8-9420-f0ddfed4426c/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=ab7c6e0c-5cc8-32e9-843c-7d239d223a05" />
   </programme>
   <programme start="20261229220000 +0800" stop="20261229223000 +0800" channel="SkySport24.it">
     <title lang="it">Sport 24 Calciomercato</title>
@@ -902,7 +907,7 @@
   <programme start="20261230193000 +0800" stop="20261230203000 +0800" channel="SkySport24.it">
     <title lang="it">Film Dell'anno 2026</title>
     <desc lang="it">Il 2026 e' l'anno dello sport italiano. Dalle Olimpiadi ai successi del tennis, passando per le medaglie di nuoto e atletica. Un anno azzurro, come il piu' giovane campione del mondo della F1</desc>
-    <icon src="https://pixel.disco.nowtv.it/uuid/029fcf26-a1c4-385c-8c4b-aa56dec3ed70/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=3b4d1ab6-ba97-3fc9-8588-263fa8e3f255" />
+    <icon src="https://pixel.disco.nowtv.it/uuid/018adb39-9109-3ee8-b32e-c07599c3af0a/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=3b4d1ab6-ba97-3fc9-8588-263fa8e3f255" />
   </programme>
   <programme start="20261230203000 +0800" stop="20261230210000 +0800" channel="SkySport24.it">
     <title lang="it">Il calcio e' servito calciomercato</title>
@@ -1729,15 +1734,10 @@
     <desc lang="it">[S2026E02] - Viaggio a Liverpool, una citta' dove il legame tra calcio e musica supera ogni limite. Qui, facciamo tappa nei luoghi che hanno segnato la storia del calcio e della musica, tra cui il porto.</desc>
     <icon src="https://pixel.disco.nowtv.it/uuid/c36f6738-9906-3b45-8e07-ad81254b0295/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=14834f95-403d-396c-8445-d449629d9094" />
   </programme>
-  <programme start="20261230071000 +0800" stop="20261230083000 +0800" channel="SkySportUno.it">
+  <programme start="20261230071000 +0800" stop="20261230090000 +0800" channel="SkySportUno.it">
     <title lang="it">Globe Soccer Awards... (Diretta)</title>
     <desc lang="it">Globe Soccer Awards 2026 28/12/2026 (ARE 2026) (ARE 2026) (ARE 2026) (ARE 2026) (ARE 2026)</desc>
     <icon src="https://pixel.disco.nowtv.it/uuid/e573a967-12b4-3ff1-a5b3-a9b5ff2840fc/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=555243f8-9091-3637-ab0e-9a4e212179b3" />
-  </programme>
-  <programme start="20261230083000 +0800" stop="20261230090000 +0800" channel="SkySportUno.it">
-    <title lang="it">Nicolo' Martinenghi, Oltre L'oro...</title>
-    <desc lang="it">Nicolo' Martinenghi ripercorre il 2026 e le tappe piu' importanti della carriera. Tra vittorie, difficolta' e nuovi obiettivi, il racconto di un campione che non smette di sorprendere</desc>
-    <icon src="https://pixel.disco.nowtv.it/uuid/58b5c591-a556-38f7-84cc-e965551fa169/16-9?territory=IT&amp;proposition=NOWOTT&amp;version=69538b9d-f93b-3efb-a48c-a29da18473ca" />
   </programme>
   <programme start="20261230090000 +0800" stop="20261230113000 +0800" channel="SkySportUno.it">
     <title lang="it">Dallas Mavericks - Miami... (Diretta)</title>

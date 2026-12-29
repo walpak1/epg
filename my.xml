@@ -288,6 +288,10 @@
     <display-name lang="en">Kanal D Drama</display-name>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kanalddrama/active/d1f21ca8367d4176212f2b5573950418.png"/>
   </channel>
+  <channel id="Kartoon Channel! - Live">
+    <display-name lang="en">Kartoon Channel! - Live</display-name>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </channel>
   <channel id="Karyam Nissaram - Live">
     <display-name lang="en">Karyam Nissaram - Live</display-name>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/karyam-active.png"/>
@@ -1534,14 +1538,9 @@
     <desc lang="en">U18s Highlights 26/27: U18s Highlights: Leicester City (H) 26/27</desc>
     <icon src="https://mediacms01.apac.beiniz.biz/league_logo/SOMUT_LEAGUE_POSTER_SINGAPORE_1920X1080.JPG"/>
   </programme>
-  <programme start="20261229190000 +0800" stop="20261229193000 +0800" channel="213186.beinau">
-    <title lang="en">PL Highlights: Nottingham Forest (H) 26/27</title>
-    <desc lang="en">Premier League Highlights 26/27: PL Highlights: Nottingham Forest (H) 26/27</desc>
-    <icon src="https://mediacms01.apac.beiniz.biz/league_logo/SOMUT_LEAGUE_POSTER_SINGAPORE_1920X1080.JPG"/>
-  </programme>
-  <programme start="20261229193000 +0800" stop="20261229200000 +0800" channel="213186.beinau">
-    <title lang="en">Facing Juventus</title>
-    <desc lang="en">Inside the Academy: Facing Juventus</desc>
+  <programme start="20261229190000 +0800" stop="20261229200000 +0800" channel="213186.beinau">
+    <title lang="en">Live: Inside Training: Sunderland (H)</title>
+    <desc lang="en">Live: Inside Training</desc>
     <icon src="https://mediacms01.apac.beiniz.biz/league_logo/SOMUT_LEAGUE_POSTER_SINGAPORE_1920X1080.JPG"/>
   </programme>
   <programme start="20261229200000 +0800" stop="20261229210000 +0800" channel="213186.beinau">
@@ -4547,9 +4546,14 @@
     <desc lang="en">UCI BMX Racing World Cup 2026 Highlights</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADSPORTS2Y2025MAR/ADMNADSPORTS2Y2025MAR-landscape-poster-v1.jpg"/>
   </programme>
-  <programme start="20261230033000 +0800" stop="20261230163000 +0800" channel="Abu Dhabi Sports 2">
+  <programme start="20261230033000 +0800" stop="20261230120000 +0800" channel="Abu Dhabi Sports 2">
     <title lang="en">Sport Confidential 2026</title>
     <desc lang="en">Sport Confidential 2026</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADSPORTS2Y2025MAR/ADMNADSPORTS2Y2025MAR-landscape-poster-v1.jpg"/>
+  </programme>
+  <programme start="20261230120000 +0800" stop="20261230163000 +0800" channel="Abu Dhabi Sports 2">
+    <title lang="en">Ghayathi Falconary Championship 2026</title>
+    <desc lang="en">Ghayathi Falconary Championship 2026</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNADSPORTS2Y2025MAR/ADMNADSPORTS2Y2025MAR-landscape-poster-v1.jpg"/>
   </programme>
   <programme start="20261230163000 +0800" stop="20261230180000 +0800" channel="Abu Dhabi Sports 2">
@@ -5324,10 +5328,15 @@ Zakia is unlike any superhero you’ve ever seen. Some say she’s a nerd, other
     <desc lang="en">Inner demons and desires form the beating heart of a crime that two friends commit and has them rise to opulence before they are forced to make atonement 70 years later when their evil deed is exposed.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNEMIRATESCHANNELY2025MAR/ADMNEMIRATESCHANNELY2025MAR-landscape-poster-v1.jpg"/>
   </programme>
-  <programme start="20261230110000 +0800" stop="20261230113000 +0800" channel="Al Emarat TV">
+  <programme start="20261230110000 +0800" stop="20261230111500 +0800" channel="Al Emarat TV">
     <title lang="en">ZAKIA AL ZAKIA</title>
     <desc lang="en">Majid TV’s first superhero series celebrates girl power!
 Zakia is unlike any superhero you’ve ever seen. Some say she’s a nerd, others say she can never compete with male superheroes –but she proves the naysayers wrong every single time. Incognito student by day and superhero by night, she’s the hero the world needs right now. And the secret to her power? Her sunglasses!</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNEMIRATESCHANNELY2025MAR/ADMNEMIRATESCHANNELY2025MAR-landscape-poster-v1.jpg"/>
+  </programme>
+  <programme start="20261230111500 +0800" stop="20261230113000 +0800" channel="Al Emarat TV">
+    <title lang="en">Shabab Al-Emarat</title>
+    <desc lang="en">Inspirational glimpses of success stories accomplished by the distinguished youth of the UAE who exemplify perseverance and excellence and set an example for their youthful peers.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/admn-ingest-inhouse/ADMNEMIRATESCHANNELY2025MAR/ADMNEMIRATESCHANNELY2025MAR-landscape-poster-v1.jpg"/>
   </programme>
   <programme start="20261230113000 +0800" stop="20261230123000 +0800" channel="Al Emarat TV">
@@ -7393,7 +7402,7 @@ Zakia is unlike any superhero you’ve ever seen. Some say she’s a nerd, other
   </programme>
   <programme start="20261229120000 +0800" stop="20261229123000 +0800" channel="Asianet ME">
     <title lang="en">Patharamattu</title>
-    <desc lang="en">S1 , E1169 : With the obligation of marrying off her three daughters, a brave mother does her best to find a responsible partner for them.</desc>
+    <desc lang="en">S1 , E1169 : Avanthika and Anok visit Nagendran, making Abhi jealous. Meanwhile, Devayani and Adarsh ensure that Nayana is comfortable.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p25472032_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261229123000 +0800" stop="20261229130000 +0800" channel="Asianet ME">
@@ -7458,7 +7467,7 @@ Zakia is unlike any superhero you’ve ever seen. Some say she’s a nerd, other
   </programme>
   <programme start="20261229223000 +0800" stop="20261229230000 +0800" channel="Asianet ME">
     <title lang="en">Santhwanam</title>
-    <desc lang="en">S2 , E809 : Sridevi leads a peaceful and happy life with her husband, Balakrishnan, and his siblings. However, the family faces various adversities that challenge their bonding.</desc>
+    <desc lang="en">S2 , E809 : Anandan breaks down in tears while thanking Aryan for his unwavering support. Later, a troubling diagnosis from his doctor leaves him deeply distressed.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p21612639_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261229230000 +0800" stop="20261229233000 +0800" channel="Asianet ME">
@@ -7483,7 +7492,7 @@ Zakia is unlike any superhero you’ve ever seen. Some say she’s a nerd, other
   </programme>
   <programme start="20261230010000 +0800" stop="20261230013000 +0800" channel="Asianet ME">
     <title lang="en">Ivar Vivahitharayal</title>
-    <desc lang="en">S1 , E155 : Bhoomi returns to her biological residence under a binding contract without realizing her true lineage. Confronted by formidable adversaries, she consequently battles to safeguard her love and reclaim her genuine identity.</desc>
+    <desc lang="en">S1 , E155 : Ummen Koshi secures Ambika's bail after proving her innocence. Later, Bhoomi feels happy at their reunion.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33275383_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230013000 +0800" stop="20261230020000 +0800" channel="Asianet ME">
@@ -7493,7 +7502,7 @@ Zakia is unlike any superhero you’ve ever seen. Some say she’s a nerd, other
   </programme>
   <programme start="20261230020000 +0800" stop="20261230023000 +0800" channel="Asianet ME">
     <title lang="en">Ee Puzhayum Kadannu</title>
-    <desc lang="en">S1 , E244 : A middle-class family's happiness is shattered by the sudden death of the father, Aravindan. Now, his daughters must navigate life's conflicts to find a path to hope.</desc>
+    <desc lang="en">S1 , E244 : Rajeshwari schemes against Kaveri when she learns about the latter's honeymoon trip. Meanwhile, Ragini decides to meet Kailas.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32308078_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230023000 +0800" stop="20261230030000 +0800" channel="Asianet ME">
@@ -7513,12 +7522,12 @@ Zakia is unlike any superhero you’ve ever seen. Some say she’s a nerd, other
   </programme>
   <programme start="20261230063000 +0800" stop="20261230070000 +0800" channel="Asianet ME">
     <title lang="en">Ivar Vivahitharayal</title>
-    <desc lang="en">S1 , E155 : Bhoomi returns to her biological residence under a binding contract without realizing her true lineage. Confronted by formidable adversaries, she consequently battles to safeguard her love and reclaim her genuine identity.</desc>
+    <desc lang="en">S1 , E155 : Ummen Koshi secures Ambika's bail after proving her innocence. Later, Bhoomi feels happy at their reunion.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33275383_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230070000 +0800" stop="20261230073000 +0800" channel="Asianet ME">
     <title lang="en">Ee Puzhayum Kadannu</title>
-    <desc lang="en">S1 , E244 : A middle-class family's happiness is shattered by the sudden death of the father, Aravindan. Now, his daughters must navigate life's conflicts to find a path to hope.</desc>
+    <desc lang="en">S1 , E244 : Rajeshwari schemes against Kaveri when she learns about the latter's honeymoon trip. Meanwhile, Ragini decides to meet Kailas.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32308078_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230073000 +0800" stop="20261230100000 +0800" channel="Asianet ME">
@@ -7528,7 +7537,7 @@ Zakia is unlike any superhero you’ve ever seen. Some say she’s a nerd, other
   </programme>
   <programme start="20261230100000 +0800" stop="20261230103000 +0800" channel="Asianet ME">
     <title lang="en">Santhwanam</title>
-    <desc lang="en">S2 , E809 : Sridevi leads a peaceful and happy life with her husband, Balakrishnan, and his siblings. However, the family faces various adversities that challenge their bonding.</desc>
+    <desc lang="en">S2 , E809 : Anandan breaks down in tears while thanking Aryan for his unwavering support. Later, a troubling diagnosis from his doctor leaves him deeply distressed.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p21612639_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230103000 +0800" stop="20261230110000 +0800" channel="Asianet ME">
@@ -7553,7 +7562,7 @@ Zakia is unlike any superhero you’ve ever seen. Some say she’s a nerd, other
   </programme>
   <programme start="20261230123000 +0800" stop="20261230130000 +0800" channel="Asianet ME">
     <title lang="en">Ivar Vivahitharayal</title>
-    <desc lang="en">S1 , E155 : Bhoomi returns to her biological residence under a binding contract without realizing her true lineage. Confronted by formidable adversaries, she consequently battles to safeguard her love and reclaim her genuine identity.</desc>
+    <desc lang="en">S1 , E155 : Ummen Koshi secures Ambika's bail after proving her innocence. Later, Bhoomi feels happy at their reunion.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33275383_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230130000 +0800" stop="20261230153000 +0800" channel="Asianet ME">
@@ -7563,7 +7572,7 @@ Zakia is unlike any superhero you’ve ever seen. Some say she’s a nerd, other
   </programme>
   <programme start="20261230153000 +0800" stop="20261230160000 +0800" channel="Asianet ME">
     <title lang="en">Ee Puzhayum Kadannu</title>
-    <desc lang="en">S1 , E244 : A middle-class family's happiness is shattered by the sudden death of the father, Aravindan. Now, his daughters must navigate life's conflicts to find a path to hope.</desc>
+    <desc lang="en">S1 , E244 : Rajeshwari schemes against Kaveri when she learns about the latter's honeymoon trip. Meanwhile, Ragini decides to meet Kailas.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32308078_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230160000 +0800" stop="20261230163000 +0800" channel="Asianet ME">
@@ -7578,7 +7587,7 @@ Zakia is unlike any superhero you’ve ever seen. Some say she’s a nerd, other
   </programme>
   <programme start="20261230170000 +0800" stop="20261230173000 +0800" channel="Asianet ME">
     <title lang="en">Santhwanam</title>
-    <desc lang="en">S2 , E809 : Sridevi leads a peaceful and happy life with her husband, Balakrishnan, and his siblings. However, the family faces various adversities that challenge their bonding.</desc>
+    <desc lang="en">S2 , E809 : Anandan breaks down in tears while thanking Aryan for his unwavering support. Later, a troubling diagnosis from his doctor leaves him deeply distressed.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p21612639_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230173000 +0800" stop="20261230203000 +0800" channel="Asianet ME">
@@ -7593,12 +7602,12 @@ Zakia is unlike any superhero you’ve ever seen. Some say she’s a nerd, other
   </programme>
   <programme start="20261230210000 +0800" stop="20261230213000 +0800" channel="Asianet ME">
     <title lang="en">Ivar Vivahitharayal</title>
-    <desc lang="en">S1 , E155 : Bhoomi returns to her biological residence under a binding contract without realizing her true lineage. Confronted by formidable adversaries, she consequently battles to safeguard her love and reclaim her genuine identity.</desc>
+    <desc lang="en">S1 , E155 : Ummen Koshi secures Ambika's bail after proving her innocence. Later, Bhoomi feels happy at their reunion.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33275383_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230213000 +0800" stop="20261230220000 +0800" channel="Asianet ME">
     <title lang="en">Ee Puzhayum Kadannu</title>
-    <desc lang="en">S1 , E244 : A middle-class family's happiness is shattered by the sudden death of the father, Aravindan. Now, his daughters must navigate life's conflicts to find a path to hope.</desc>
+    <desc lang="en">S1 , E244 : Rajeshwari schemes against Kaveri when she learns about the latter's honeymoon trip. Meanwhile, Ragini decides to meet Kailas.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32308078_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230220000 +0800" stop="20261230223000 +0800" channel="Asianet ME">
@@ -17817,7 +17826,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229023000 +0800" stop="20261229040000 +0800" channel="Colors HD">
     <title lang="en">Pyaar Ka Pressure Cooker</title>
-    <desc lang="en">S1 , E8 : Ten couples share one house for seven weeks, testing their relationships under pressure as parents enter the picture. Will love survive the challenges, or will tensions explode?</desc>
+    <desc lang="en">S1 , E8 : Relationships are put to the test with exciting challenges. However, heated arguments between parents cause tensions to rise.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34839750_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261229040000 +0800" stop="20261229043000 +0800" channel="Colors HD">
@@ -17847,7 +17856,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229063000 +0800" stop="20261229070000 +0800" channel="Colors HD">
     <title lang="en">Mannat Harr Khushi Paane Ki</title>
-    <desc lang="en">S2 , E63 : Mannat, a gifted young chef, dreams big but faces a formidable obstacle, her ruthless employer Aishwarya. Unknown to both, Aishwarya is also Mannat's birth mother who abandoned her when she was born.</desc>
+    <desc lang="en">S2 , E63 : Mannat is against Tanisha marrying into Kabir's family. Meanwhile, Kabir expresses his regret about Virat's accident.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p29088348_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261229070000 +0800" stop="20261229073000 +0800" channel="Colors HD">
@@ -17862,7 +17871,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229080000 +0800" stop="20261229083000 +0800" channel="Colors HD">
     <title lang="en">Mahadev &amp; Sons</title>
-    <desc lang="en">S1 , E280 : Mahadev's principled approach to guiding his family with a firm hand unintentionally sows the seeds of rebellion, ushering in an era of generational discord.</desc>
+    <desc lang="en">S1 , E280 : Priya is encouraged to forget Vishwa and give Rajji another chance. Later, when Rajji gets Priya married to Vishwa, she faces the family's wrath.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32050463_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261229083000 +0800" stop="20261229090000 +0800" channel="Colors HD">
@@ -17887,12 +17896,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229103000 +0800" stop="20261229110000 +0800" channel="Colors HD">
     <title lang="en">Mannat Harr Khushi Paane Ki</title>
-    <desc lang="en">S2 , E63 : Mannat, a gifted young chef, dreams big but faces a formidable obstacle, her ruthless employer Aishwarya. Unknown to both, Aishwarya is also Mannat's birth mother who abandoned her when she was born.</desc>
+    <desc lang="en">S2 , E63 : Mannat is against Tanisha marrying into Kabir's family. Meanwhile, Kabir expresses his regret about Virat's accident.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p29088348_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261229110000 +0800" stop="20261229113000 +0800" channel="Colors HD">
     <title lang="en">Mahadev &amp; Sons</title>
-    <desc lang="en">S1 , E280 : Mahadev's principled approach to guiding his family with a firm hand unintentionally sows the seeds of rebellion, ushering in an era of generational discord.</desc>
+    <desc lang="en">S1 , E280 : Priya is encouraged to forget Vishwa and give Rajji another chance. Later, when Rajji gets Priya married to Vishwa, she faces the family's wrath.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32050463_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261229113000 +0800" stop="20261229120000 +0800" channel="Colors HD">
@@ -17912,7 +17921,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229130000 +0800" stop="20261229133000 +0800" channel="Colors HD">
     <title lang="en">Mahadev &amp; Sons</title>
-    <desc lang="en">S1 , E280 : Mahadev's principled approach to guiding his family with a firm hand unintentionally sows the seeds of rebellion, ushering in an era of generational discord.</desc>
+    <desc lang="en">S1 , E280 : Priya is encouraged to forget Vishwa and give Rajji another chance. Later, when Rajji gets Priya married to Vishwa, she faces the family's wrath.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32050463_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261229133000 +0800" stop="20261229140000 +0800" channel="Colors HD">
@@ -17922,12 +17931,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229140000 +0800" stop="20261229153000 +0800" channel="Colors HD">
     <title lang="en">Pyaar Ka Pressure Cooker</title>
-    <desc lang="en">S1 , E8 : Ten couples share one house for seven weeks, testing their relationships under pressure as parents enter the picture. Will love survive the challenges, or will tensions explode?</desc>
+    <desc lang="en">S1 , E8 : Relationships are put to the test with exciting challenges. However, heated arguments between parents cause tensions to rise.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34839750_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261229153000 +0800" stop="20261229160000 +0800" channel="Colors HD">
     <title lang="en">Mannat Harr Khushi Paane Ki</title>
-    <desc lang="en">S2 , E63 : Mannat, a gifted young chef, dreams big but faces a formidable obstacle, her ruthless employer Aishwarya. Unknown to both, Aishwarya is also Mannat's birth mother who abandoned her when she was born.</desc>
+    <desc lang="en">S2 , E63 : Mannat is against Tanisha marrying into Kabir's family. Meanwhile, Kabir expresses his regret about Virat's accident.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p29088348_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261229160000 +0800" stop="20261229163000 +0800" channel="Colors HD">
@@ -17937,7 +17946,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229163000 +0800" stop="20261229170000 +0800" channel="Colors HD">
     <title lang="en">Mahadev &amp; Sons</title>
-    <desc lang="en">S1 , E280 : Mahadev's principled approach to guiding his family with a firm hand unintentionally sows the seeds of rebellion, ushering in an era of generational discord.</desc>
+    <desc lang="en">S1 , E280 : Priya is encouraged to forget Vishwa and give Rajji another chance. Later, when Rajji gets Priya married to Vishwa, she faces the family's wrath.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32050463_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261229170000 +0800" stop="20261229173000 +0800" channel="Colors HD">
@@ -17967,17 +17976,17 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229193000 +0800" stop="20261229200000 +0800" channel="Colors HD">
     <title lang="en">Mannat Harr Khushi Paane Ki</title>
-    <desc lang="en">S2 , E63 : Mannat, a gifted young chef, dreams big but faces a formidable obstacle, her ruthless employer Aishwarya. Unknown to both, Aishwarya is also Mannat's birth mother who abandoned her when she was born.</desc>
+    <desc lang="en">S2 , E63 : Mannat is against Tanisha marrying into Kabir's family. Meanwhile, Kabir expresses his regret about Virat's accident.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p29088348_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261229200000 +0800" stop="20261229213000 +0800" channel="Colors HD">
     <title lang="en">Pyaar Ka Pressure Cooker</title>
-    <desc lang="en">S1 , E8 : Ten couples share one house for seven weeks, testing their relationships under pressure as parents enter the picture. Will love survive the challenges, or will tensions explode?</desc>
+    <desc lang="en">S1 , E8 : Relationships are put to the test with exciting challenges. However, heated arguments between parents cause tensions to rise.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34839750_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261229213000 +0800" stop="20261229220000 +0800" channel="Colors HD">
     <title lang="en">Mahadev &amp; Sons</title>
-    <desc lang="en">S1 , E280 : Mahadev's principled approach to guiding his family with a firm hand unintentionally sows the seeds of rebellion, ushering in an era of generational discord.</desc>
+    <desc lang="en">S1 , E280 : Priya is encouraged to forget Vishwa and give Rajji another chance. Later, when Rajji gets Priya married to Vishwa, she faces the family's wrath.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32050463_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261229220000 +0800" stop="20261229223000 +0800" channel="Colors HD">
@@ -17997,7 +18006,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229233000 +0800" stop="20261230000000 +0800" channel="Colors HD">
     <title lang="en">Mannat Harr Khushi Paane Ki</title>
-    <desc lang="en">S2 , E64 : Mannat, a gifted young chef, dreams big but faces a formidable obstacle, her ruthless employer Aishwarya. Unknown to both, Aishwarya is also Mannat's birth mother who abandoned her when she was born.</desc>
+    <desc lang="en">S2 , E64 : Kabir is confronted with DNA results that prove that Virat is alive. Later, the Juneja family is overjoyed when Tanisha's wedding date gets finalised.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p29088348_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230000000 +0800" stop="20261230003000 +0800" channel="Colors HD">
@@ -18012,17 +18021,17 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230010000 +0800" stop="20261230013000 +0800" channel="Colors HD">
     <title lang="en">Bareilly Ki Bacchan</title>
-    <desc lang="en">S1 , E172 : Ambitious Sangam marries carefree Krishna Bacchan and moves into a home with only male residents. However, she faces the daunting challenge of winning over her eccentric in-laws.</desc>
+    <desc lang="en">S1 , E172 : Sangam reprimands Krishna for his behaviour after he boasts about confronting Sangam's boss. Later, she worries about him.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33728804_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230013000 +0800" stop="20261230020000 +0800" channel="Colors HD">
     <title lang="en">Shayad Yahi Hai Pyaar</title>
-    <desc lang="en">S1 , E74 : After leaving a toxic relationship, 35-year-old Preeti gets a second chance at love when 25-year-old Aarav enters her life. As their bond grows, they navigate societal taboos due to their age gap.</desc>
+    <desc lang="en">S1 , E74 : Shanti grows anxious following Preeti's detention by the police. Meanwhile, Nakul intimidates Preeti and urges her to welcome him.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34138733_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230020000 +0800" stop="20261230023000 +0800" channel="Colors HD">
     <title lang="en">Mahadev &amp; Sons</title>
-    <desc lang="en">S1 , E281 : Mahadev's principled approach to guiding his family with a firm hand unintentionally sows the seeds of rebellion, ushering in an era of generational discord.</desc>
+    <desc lang="en">S1 , E281 : Narmada stands in support of Rajji and exposes Mogra and Priya's mistakes. Meanwhile, Vidya gets influenced by Bhanu's words and turns against Rajji.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32050463_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230023000 +0800" stop="20261230040000 +0800" channel="Colors HD">
@@ -18037,12 +18046,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230043000 +0800" stop="20261230050000 +0800" channel="Colors HD">
     <title lang="en">Bareilly Ki Bacchan</title>
-    <desc lang="en">S1 , E172 : Ambitious Sangam marries carefree Krishna Bacchan and moves into a home with only male residents. However, she faces the daunting challenge of winning over her eccentric in-laws.</desc>
+    <desc lang="en">S1 , E172 : Sangam reprimands Krishna for his behaviour after he boasts about confronting Sangam's boss. Later, she worries about him.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33728804_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230050000 +0800" stop="20261230053000 +0800" channel="Colors HD">
     <title lang="en">Shayad Yahi Hai Pyaar</title>
-    <desc lang="en">S1 , E74 : After leaving a toxic relationship, 35-year-old Preeti gets a second chance at love when 25-year-old Aarav enters her life. As their bond grows, they navigate societal taboos due to their age gap.</desc>
+    <desc lang="en">S1 , E74 : Shanti grows anxious following Preeti's detention by the police. Meanwhile, Nakul intimidates Preeti and urges her to welcome him.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34138733_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230053000 +0800" stop="20261230060000 +0800" channel="Colors HD">
@@ -18057,22 +18066,22 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230063000 +0800" stop="20261230070000 +0800" channel="Colors HD">
     <title lang="en">Mannat Harr Khushi Paane Ki</title>
-    <desc lang="en">S2 , E64 : Mannat, a gifted young chef, dreams big but faces a formidable obstacle, her ruthless employer Aishwarya. Unknown to both, Aishwarya is also Mannat's birth mother who abandoned her when she was born.</desc>
+    <desc lang="en">S2 , E64 : Kabir is confronted with DNA results that prove that Virat is alive. Later, the Juneja family is overjoyed when Tanisha's wedding date gets finalised.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p29088348_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230070000 +0800" stop="20261230073000 +0800" channel="Colors HD">
     <title lang="en">Shayad Yahi Hai Pyaar</title>
-    <desc lang="en">S1 , E74 : After leaving a toxic relationship, 35-year-old Preeti gets a second chance at love when 25-year-old Aarav enters her life. As their bond grows, they navigate societal taboos due to their age gap.</desc>
+    <desc lang="en">S1 , E74 : Shanti grows anxious following Preeti's detention by the police. Meanwhile, Nakul intimidates Preeti and urges her to welcome him.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34138733_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230073000 +0800" stop="20261230080000 +0800" channel="Colors HD">
     <title lang="en">Bareilly Ki Bacchan</title>
-    <desc lang="en">S1 , E172 : Ambitious Sangam marries carefree Krishna Bacchan and moves into a home with only male residents. However, she faces the daunting challenge of winning over her eccentric in-laws.</desc>
+    <desc lang="en">S1 , E172 : Sangam reprimands Krishna for his behaviour after he boasts about confronting Sangam's boss. Later, she worries about him.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33728804_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230080000 +0800" stop="20261230083000 +0800" channel="Colors HD">
     <title lang="en">Mahadev &amp; Sons</title>
-    <desc lang="en">S1 , E281 : Mahadev's principled approach to guiding his family with a firm hand unintentionally sows the seeds of rebellion, ushering in an era of generational discord.</desc>
+    <desc lang="en">S1 , E281 : Narmada stands in support of Rajji and exposes Mogra and Priya's mistakes. Meanwhile, Vidya gets influenced by Bhanu's words and turns against Rajji.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32050463_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230083000 +0800" stop="20261230090000 +0800" channel="Colors HD">
@@ -18092,17 +18101,17 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230100000 +0800" stop="20261230103000 +0800" channel="Colors HD">
     <title lang="en">Shayad Yahi Hai Pyaar</title>
-    <desc lang="en">S1 , E74 : After leaving a toxic relationship, 35-year-old Preeti gets a second chance at love when 25-year-old Aarav enters her life. As their bond grows, they navigate societal taboos due to their age gap.</desc>
+    <desc lang="en">S1 , E74 : Shanti grows anxious following Preeti's detention by the police. Meanwhile, Nakul intimidates Preeti and urges her to welcome him.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34138733_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230103000 +0800" stop="20261230110000 +0800" channel="Colors HD">
     <title lang="en">Mannat Harr Khushi Paane Ki</title>
-    <desc lang="en">S2 , E64 : Mannat, a gifted young chef, dreams big but faces a formidable obstacle, her ruthless employer Aishwarya. Unknown to both, Aishwarya is also Mannat's birth mother who abandoned her when she was born.</desc>
+    <desc lang="en">S2 , E64 : Kabir is confronted with DNA results that prove that Virat is alive. Later, the Juneja family is overjoyed when Tanisha's wedding date gets finalised.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p29088348_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230110000 +0800" stop="20261230113000 +0800" channel="Colors HD">
     <title lang="en">Mahadev &amp; Sons</title>
-    <desc lang="en">S1 , E281 : Mahadev's principled approach to guiding his family with a firm hand unintentionally sows the seeds of rebellion, ushering in an era of generational discord.</desc>
+    <desc lang="en">S1 , E281 : Narmada stands in support of Rajji and exposes Mogra and Priya's mistakes. Meanwhile, Vidya gets influenced by Bhanu's words and turns against Rajji.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32050463_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230113000 +0800" stop="20261230120000 +0800" channel="Colors HD">
@@ -18117,12 +18126,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230123000 +0800" stop="20261230130000 +0800" channel="Colors HD">
     <title lang="en">Bareilly Ki Bacchan</title>
-    <desc lang="en">S1 , E172 : Ambitious Sangam marries carefree Krishna Bacchan and moves into a home with only male residents. However, she faces the daunting challenge of winning over her eccentric in-laws.</desc>
+    <desc lang="en">S1 , E172 : Sangam reprimands Krishna for his behaviour after he boasts about confronting Sangam's boss. Later, she worries about him.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33728804_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230130000 +0800" stop="20261230133000 +0800" channel="Colors HD">
     <title lang="en">Mahadev &amp; Sons</title>
-    <desc lang="en">S1 , E281 : Mahadev's principled approach to guiding his family with a firm hand unintentionally sows the seeds of rebellion, ushering in an era of generational discord.</desc>
+    <desc lang="en">S1 , E281 : Narmada stands in support of Rajji and exposes Mogra and Priya's mistakes. Meanwhile, Vidya gets influenced by Bhanu's words and turns against Rajji.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32050463_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230133000 +0800" stop="20261230140000 +0800" channel="Colors HD">
@@ -18137,17 +18146,17 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230153000 +0800" stop="20261230160000 +0800" channel="Colors HD">
     <title lang="en">Mannat Harr Khushi Paane Ki</title>
-    <desc lang="en">S2 , E64 : Mannat, a gifted young chef, dreams big but faces a formidable obstacle, her ruthless employer Aishwarya. Unknown to both, Aishwarya is also Mannat's birth mother who abandoned her when she was born.</desc>
+    <desc lang="en">S2 , E64 : Kabir is confronted with DNA results that prove that Virat is alive. Later, the Juneja family is overjoyed when Tanisha's wedding date gets finalised.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p29088348_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230160000 +0800" stop="20261230163000 +0800" channel="Colors HD">
     <title lang="en">Shayad Yahi Hai Pyaar</title>
-    <desc lang="en">S1 , E74 : After leaving a toxic relationship, 35-year-old Preeti gets a second chance at love when 25-year-old Aarav enters her life. As their bond grows, they navigate societal taboos due to their age gap.</desc>
+    <desc lang="en">S1 , E74 : Shanti grows anxious following Preeti's detention by the police. Meanwhile, Nakul intimidates Preeti and urges her to welcome him.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34138733_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230163000 +0800" stop="20261230170000 +0800" channel="Colors HD">
     <title lang="en">Mahadev &amp; Sons</title>
-    <desc lang="en">S1 , E281 : Mahadev's principled approach to guiding his family with a firm hand unintentionally sows the seeds of rebellion, ushering in an era of generational discord.</desc>
+    <desc lang="en">S1 , E281 : Narmada stands in support of Rajji and exposes Mogra and Priya's mistakes. Meanwhile, Vidya gets influenced by Bhanu's words and turns against Rajji.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32050463_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230170000 +0800" stop="20261230173000 +0800" channel="Colors HD">
@@ -18162,12 +18171,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230180000 +0800" stop="20261230183000 +0800" channel="Colors HD">
     <title lang="en">Bareilly Ki Bacchan</title>
-    <desc lang="en">S1 , E172 : Ambitious Sangam marries carefree Krishna Bacchan and moves into a home with only male residents. However, she faces the daunting challenge of winning over her eccentric in-laws.</desc>
+    <desc lang="en">S1 , E172 : Sangam reprimands Krishna for his behaviour after he boasts about confronting Sangam's boss. Later, she worries about him.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33728804_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230183000 +0800" stop="20261230190000 +0800" channel="Colors HD">
     <title lang="en">Shayad Yahi Hai Pyaar</title>
-    <desc lang="en">S1 , E74 : After leaving a toxic relationship, 35-year-old Preeti gets a second chance at love when 25-year-old Aarav enters her life. As their bond grows, they navigate societal taboos due to their age gap.</desc>
+    <desc lang="en">S1 , E74 : Shanti grows anxious following Preeti's detention by the police. Meanwhile, Nakul intimidates Preeti and urges her to welcome him.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34138733_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230190000 +0800" stop="20261230193000 +0800" channel="Colors HD">
@@ -18177,7 +18186,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230193000 +0800" stop="20261230200000 +0800" channel="Colors HD">
     <title lang="en">Mannat Harr Khushi Paane Ki</title>
-    <desc lang="en">S2 , E64 : Mannat, a gifted young chef, dreams big but faces a formidable obstacle, her ruthless employer Aishwarya. Unknown to both, Aishwarya is also Mannat's birth mother who abandoned her when she was born.</desc>
+    <desc lang="en">S2 , E64 : Kabir is confronted with DNA results that prove that Virat is alive. Later, the Juneja family is overjoyed when Tanisha's wedding date gets finalised.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p29088348_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230200000 +0800" stop="20261230213000 +0800" channel="Colors HD">
@@ -18187,12 +18196,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230213000 +0800" stop="20261230220000 +0800" channel="Colors HD">
     <title lang="en">Mahadev &amp; Sons</title>
-    <desc lang="en">S1 , E281 : Mahadev's principled approach to guiding his family with a firm hand unintentionally sows the seeds of rebellion, ushering in an era of generational discord.</desc>
+    <desc lang="en">S1 , E281 : Narmada stands in support of Rajji and exposes Mogra and Priya's mistakes. Meanwhile, Vidya gets influenced by Bhanu's words and turns against Rajji.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32050463_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230220000 +0800" stop="20261230223000 +0800" channel="Colors HD">
     <title lang="en">Shayad Yahi Hai Pyaar</title>
-    <desc lang="en">S1 , E74 : After leaving a toxic relationship, 35-year-old Preeti gets a second chance at love when 25-year-old Aarav enters her life. As their bond grows, they navigate societal taboos due to their age gap.</desc>
+    <desc lang="en">S1 , E74 : Shanti grows anxious following Preeti's detention by the police. Meanwhile, Nakul intimidates Preeti and urges her to welcome him.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34138733_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230223000 +0800" stop="20261230230000 +0800" channel="Colors HD">
@@ -18347,7 +18356,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229210000 +0800" stop="20261229213000 +0800" channel="Colors Kannada">
     <title lang="en">Pavithra Bandhana</title>
-    <desc lang="en">S1 , E268 : Fate leads Pavithra to an unexpected encounter at Amma's Coffee shop, oblivious to the peril around her. Her life takes a dramatic turn when an unforeseen marriage to Dev abruptly alters her destiny.</desc>
+    <desc lang="en">S1 , E268 : Radhika's acceptance delights Pavithra and draws her into Dev's embrace. Meanwhile, amrata secretly envies their growing closeness while Rajath wrestles with his private worries.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32260804_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261229213000 +0800" stop="20261229220000 +0800" channel="Colors Kannada">
@@ -18392,7 +18401,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230023000 +0800" stop="20261230030000 +0800" channel="Colors Kannada">
     <title lang="en">Pavithra Bandhana</title>
-    <desc lang="en">S1 , E268 : Fate leads Pavithra to an unexpected encounter at Amma's Coffee shop, oblivious to the peril around her. Her life takes a dramatic turn when an unforeseen marriage to Dev abruptly alters her destiny.</desc>
+    <desc lang="en">S1 , E268 : Radhika's acceptance delights Pavithra and draws her into Dev's embrace. Meanwhile, amrata secretly envies their growing closeness while Rajath wrestles with his private worries.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32260804_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230030000 +0800" stop="20261230033000 +0800" channel="Colors Kannada">
@@ -18422,7 +18431,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230053000 +0800" stop="20261230060000 +0800" channel="Colors Kannada">
     <title lang="en">Pavithra Bandhana</title>
-    <desc lang="en">S1 , E268 : Fate leads Pavithra to an unexpected encounter at Amma's Coffee shop, oblivious to the peril around her. Her life takes a dramatic turn when an unforeseen marriage to Dev abruptly alters her destiny.</desc>
+    <desc lang="en">S1 , E268 : Radhika's acceptance delights Pavithra and draws her into Dev's embrace. Meanwhile, amrata secretly envies their growing closeness while Rajath wrestles with his private worries.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32260804_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230060000 +0800" stop="20261230063000 +0800" channel="Colors Kannada">
@@ -18492,7 +18501,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230160000 +0800" stop="20261230163000 +0800" channel="Colors Kannada">
     <title lang="en">Pavithra Bandhana</title>
-    <desc lang="en">S1 , E268 : Fate leads Pavithra to an unexpected encounter at Amma's Coffee shop, oblivious to the peril around her. Her life takes a dramatic turn when an unforeseen marriage to Dev abruptly alters her destiny.</desc>
+    <desc lang="en">S1 , E268 : Radhika's acceptance delights Pavithra and draws her into Dev's embrace. Meanwhile, amrata secretly envies their growing closeness while Rajath wrestles with his private worries.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32260804_b_h8_ac.jpg"/>
   </programme>
   <programme start="20261230163000 +0800" stop="20261230170000 +0800" channel="Colors Kannada">
@@ -26133,6 +26142,246 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
     <title lang="en">Family Secrets</title>
     <desc lang="en">S1 , E14 : Kerem, Kemal's young child and the heir to his wealth, is kidnapped by enemies of the family, prompting a relentless search that uncovers buried secrets.</desc>
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/rObEoPq7.jpg"/>
+  </programme>
+  <programme start="20261229000000 +0800" stop="20261229010000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229010000 +0800" stop="20261229020000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229020000 +0800" stop="20261229030000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229030000 +0800" stop="20261229040000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229040000 +0800" stop="20261229050000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229050000 +0800" stop="20261229060000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229060000 +0800" stop="20261229070000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229070000 +0800" stop="20261229080000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229080000 +0800" stop="20261229090000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229090000 +0800" stop="20261229100000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229100000 +0800" stop="20261229110000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229110000 +0800" stop="20261229120000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229120000 +0800" stop="20261229130000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229130000 +0800" stop="20261229140000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229140000 +0800" stop="20261229150000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229150000 +0800" stop="20261229160000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229160000 +0800" stop="20261229170000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229170000 +0800" stop="20261229180000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229180000 +0800" stop="20261229190000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229190000 +0800" stop="20261229200000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229200000 +0800" stop="20261229210000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229210000 +0800" stop="20261229220000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229220000 +0800" stop="20261229230000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261229230000 +0800" stop="20261230000000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230000000 +0800" stop="20261230010000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230010000 +0800" stop="20261230020000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230020000 +0800" stop="20261230030000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230030000 +0800" stop="20261230040000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230040000 +0800" stop="20261230050000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230050000 +0800" stop="20261230060000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230060000 +0800" stop="20261230070000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230070000 +0800" stop="20261230080000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230080000 +0800" stop="20261230090000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230090000 +0800" stop="20261230100000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230100000 +0800" stop="20261230110000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230110000 +0800" stop="20261230120000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230120000 +0800" stop="20261230130000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230130000 +0800" stop="20261230140000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230140000 +0800" stop="20261230150000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230150000 +0800" stop="20261230160000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230160000 +0800" stop="20261230170000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230170000 +0800" stop="20261230180000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230180000 +0800" stop="20261230190000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230190000 +0800" stop="20261230200000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230200000 +0800" stop="20261230210000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230210000 +0800" stop="20261230220000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230220000 +0800" stop="20261230230000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
+  </programme>
+  <programme start="20261230230000 +0800" stop="20261231000000 +0800" channel="Kartoon Channel! - Live">
+    <title lang="en">Kartoon Channel!</title>
+    <desc lang="en">Is the home of the very best in kids and family entertainment.</desc>
+    <icon src="https://mena-img-cdn-lb.aws.playco.com/prd-peg-data/default/images/logos/live/v2/kartoonchannel-active.png"/>
   </programme>
   <programme start="20261229000000 +0800" stop="20261229010000 +0800" channel="Karyam Nissaram - Live">
     <title lang="en">Karyam Nissaram</title>
@@ -40077,7 +40326,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229193000 +0800" stop="20261229200000 +0800" channel="Sab TV">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E180 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E180 : Kanha and his friends get blamed by Phoolwanti for ruining Gau Diwas. Soon, Yashoda scolds Kanha for his actions.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261229200000 +0800" stop="20261229203000 +0800" channel="Sab TV">
@@ -40097,7 +40346,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229213000 +0800" stop="20261229220000 +0800" channel="Sab TV">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E180 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E180 : Kanha and his friends get blamed by Phoolwanti for ruining Gau Diwas. Soon, Yashoda scolds Kanha for his actions.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261229220000 +0800" stop="20261229223000 +0800" channel="Sab TV">
@@ -40117,7 +40366,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229233000 +0800" stop="20261230000000 +0800" channel="Sab TV">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E180 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E180 : Kanha and his friends get blamed by Phoolwanti for ruining Gau Diwas. Soon, Yashoda scolds Kanha for his actions.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230000000 +0800" stop="20261230003000 +0800" channel="Sab TV">
@@ -40137,7 +40386,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230012500 +0800" stop="20261230015100 +0800" channel="Sab TV">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E180 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E180 : Kanha and his friends get blamed by Phoolwanti for ruining Gau Diwas. Soon, Yashoda scolds Kanha for his actions.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230015100 +0800" stop="20261230021700 +0800" channel="Sab TV">
@@ -40172,7 +40421,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230042400 +0800" stop="20261230045000 +0800" channel="Sab TV">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E180 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E180 : Kanha and his friends get blamed by Phoolwanti for ruining Gau Diwas. Soon, Yashoda scolds Kanha for his actions.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230045000 +0800" stop="20261230051600 +0800" channel="Sab TV">
@@ -40197,7 +40446,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230063400 +0800" stop="20261230070000 +0800" channel="Sab TV">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E180 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E180 : Kanha and his friends get blamed by Phoolwanti for ruining Gau Diwas. Soon, Yashoda scolds Kanha for his actions.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230070000 +0800" stop="20261230072600 +0800" channel="Sab TV">
@@ -40222,7 +40471,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230085500 +0800" stop="20261230092100 +0800" channel="Sab TV">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E180 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E180 : Kanha and his friends get blamed by Phoolwanti for ruining Gau Diwas. Soon, Yashoda scolds Kanha for his actions.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230092100 +0800" stop="20261230094700 +0800" channel="Sab TV">
@@ -40297,7 +40546,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230151200 +0800" stop="20261230153900 +0800" channel="Sab TV">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E180 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E180 : Kanha and his friends get blamed by Phoolwanti for ruining Gau Diwas. Soon, Yashoda scolds Kanha for his actions.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230153900 +0800" stop="20261230160500 +0800" channel="Sab TV">
@@ -40322,7 +40571,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230172300 +0800" stop="20261230174900 +0800" channel="Sab TV">
     <title lang="en">Hastinapur Ke Veer</title>
-    <desc lang="en">S1 , E180 : Five noble Pandava brothers bravely unite to combat ruthless injustice threatening their peaceful kingdom. Furthermore, their unwavering devotion to dharma secures total victory.</desc>
+    <desc lang="en">S1 , E180 : Kanha and his friends get blamed by Phoolwanti for ruining Gau Diwas. Soon, Yashoda scolds Kanha for his actions.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33120073_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230174900 +0800" stop="20261230181500 +0800" channel="Sab TV">
@@ -45556,7 +45805,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229203000 +0800" stop="20261229210000 +0800" channel="Star Jalsha">
     <title lang="en">Ashirbad</title>
-    <desc lang="en">S1 , E93 : After falling in love with Mallar, the youngest son in an affection-starved, all-male family, Meghla sets out to turn their disorganised residence into a warm, loving home.</desc>
+    <desc lang="en">S1 , E93 : Meghla becomes furious when Arpan tries to murder Bhairab. Meanwhile, she promises Mallar that Arpan will pay for harming Bhairab.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34213891_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261229210000 +0800" stop="20261229213000 +0800" channel="Star Jalsha">
@@ -45566,7 +45815,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229213000 +0800" stop="20261229220000 +0800" channel="Star Jalsha">
     <title lang="en">Kumkum</title>
-    <desc lang="en">S1 , E196 : Defying her 'ill-fated' reputation, the resilient widow Kumkum marries Ishan and revitalises their declining leather enterprise. Furthermore, her visionary designs subsequently catalyse this global triumph.</desc>
+    <desc lang="en">S1 , E196 : Dipti's special guest, Nandini, takes on the role of judge for the baking contest. Meanwhile, Kumkum and Kartik share an exciting moment when the results are announced.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33394825_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261229220000 +0800" stop="20261229223000 +0800" channel="Star Jalsha">
@@ -45581,12 +45830,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229230000 +0800" stop="20261229233000 +0800" channel="Star Jalsha">
     <title lang="en">Adorer Nouko</title>
-    <desc lang="en">S1 , E36 : Two close friends, Raji and Sourjo, are confident that their bond will firmly remain platonic. However, will evolving feelings shape their future and change their relationship?</desc>
+    <desc lang="en">S1 , E36 : Pratima works to arrange Sourjo's marriage quickly. Meanwhile, Sourjo and his friends anxiously await their college placement results.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34689756_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261229233000 +0800" stop="20261230000000 +0800" channel="Star Jalsha">
     <title lang="en">Gangaa</title>
-    <desc lang="en">S1 , E293 : Growing up as an orphan, Gangaa moves through life fighting societal injustice. Later, she crosses paths with Arjun, a righteous cop, which changes the course of her life.</desc>
+    <desc lang="en">S1 , E293 : Upali is heartbroken after learning things about Promit and struggles with her feelings for him. However, Gangaa comes to help her.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33318319_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230000000 +0800" stop="20261230003000 +0800" channel="Star Jalsha">
@@ -45601,7 +45850,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230010000 +0800" stop="20261230013000 +0800" channel="Star Jalsha">
     <title lang="en">Sangsarer Sangkirtan</title>
-    <desc lang="en">S1 , E226 : Shanti ignites a rivalry with her father-in-law after she marries Jayanta. Later, they both team up to save their heritage.</desc>
+    <desc lang="en">S1 , E226 : Tarapodo gives away Bongshi's ancestral blanket, ruining Shanti's plan. Meanwhile, Bongshi's gesture is appreciated by the neighbours.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32867645_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230013000 +0800" stop="20261230020000 +0800" channel="Star Jalsha">
@@ -45611,7 +45860,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230020000 +0800" stop="20261230023000 +0800" channel="Star Jalsha">
     <title lang="en">Adorer Nouko</title>
-    <desc lang="en">S1 , E36 : Two close friends, Raji and Sourjo, are confident that their bond will firmly remain platonic. However, will evolving feelings shape their future and change their relationship?</desc>
+    <desc lang="en">S1 , E36 : Pratima works to arrange Sourjo's marriage quickly. Meanwhile, Sourjo and his friends anxiously await their college placement results.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34689756_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230023000 +0800" stop="20261230030000 +0800" channel="Star Jalsha">
@@ -45621,7 +45870,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230030000 +0800" stop="20261230033000 +0800" channel="Star Jalsha">
     <title lang="en">Ashirbad</title>
-    <desc lang="en">S1 , E93 : After falling in love with Mallar, the youngest son in an affection-starved, all-male family, Meghla sets out to turn their disorganised residence into a warm, loving home.</desc>
+    <desc lang="en">S1 , E93 : Meghla becomes furious when Arpan tries to murder Bhairab. Meanwhile, she promises Mallar that Arpan will pay for harming Bhairab.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34213891_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230033000 +0800" stop="20261230040000 +0800" channel="Star Jalsha">
@@ -45631,12 +45880,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230040000 +0800" stop="20261230043000 +0800" channel="Star Jalsha">
     <title lang="en">Kumkum</title>
-    <desc lang="en">S1 , E196 : Defying her 'ill-fated' reputation, the resilient widow Kumkum marries Ishan and revitalises their declining leather enterprise. Furthermore, her visionary designs subsequently catalyse this global triumph.</desc>
+    <desc lang="en">S1 , E196 : Dipti's special guest, Nandini, takes on the role of judge for the baking contest. Meanwhile, Kumkum and Kartik share an exciting moment when the results are announced.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33394825_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230043000 +0800" stop="20261230050000 +0800" channel="Star Jalsha">
     <title lang="en">Gangaa</title>
-    <desc lang="en">S1 , E293 : Growing up as an orphan, Gangaa moves through life fighting societal injustice. Later, she crosses paths with Arjun, a righteous cop, which changes the course of her life.</desc>
+    <desc lang="en">S1 , E293 : Upali is heartbroken after learning things about Promit and struggles with her feelings for him. However, Gangaa comes to help her.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33318319_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230050000 +0800" stop="20261230053000 +0800" channel="Star Jalsha">
@@ -45656,17 +45905,17 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230080000 +0800" stop="20261230083000 +0800" channel="Star Jalsha">
     <title lang="en">Adorer Nouko</title>
-    <desc lang="en">S1 , E36 : Two close friends, Raji and Sourjo, are confident that their bond will firmly remain platonic. However, will evolving feelings shape their future and change their relationship?</desc>
+    <desc lang="en">S1 , E36 : Pratima works to arrange Sourjo's marriage quickly. Meanwhile, Sourjo and his friends anxiously await their college placement results.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34689756_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230083000 +0800" stop="20261230090000 +0800" channel="Star Jalsha">
     <title lang="en">Sangsarer Sangkirtan</title>
-    <desc lang="en">S1 , E226 : Shanti ignites a rivalry with her father-in-law after she marries Jayanta. Later, they both team up to save their heritage.</desc>
+    <desc lang="en">S1 , E226 : Tarapodo gives away Bongshi's ancestral blanket, ruining Shanti's plan. Meanwhile, Bongshi's gesture is appreciated by the neighbours.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32867645_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230090000 +0800" stop="20261230093000 +0800" channel="Star Jalsha">
     <title lang="en">Kumkum</title>
-    <desc lang="en">S1 , E196 : Defying her 'ill-fated' reputation, the resilient widow Kumkum marries Ishan and revitalises their declining leather enterprise. Furthermore, her visionary designs subsequently catalyse this global triumph.</desc>
+    <desc lang="en">S1 , E196 : Dipti's special guest, Nandini, takes on the role of judge for the baking contest. Meanwhile, Kumkum and Kartik share an exciting moment when the results are announced.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33394825_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230093000 +0800" stop="20261230103000 +0800" channel="Star Jalsha">
@@ -45676,12 +45925,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230103000 +0800" stop="20261230110000 +0800" channel="Star Jalsha">
     <title lang="en">Adorer Nouko</title>
-    <desc lang="en">S1 , E36 : Two close friends, Raji and Sourjo, are confident that their bond will firmly remain platonic. However, will evolving feelings shape their future and change their relationship?</desc>
+    <desc lang="en">S1 , E36 : Pratima works to arrange Sourjo's marriage quickly. Meanwhile, Sourjo and his friends anxiously await their college placement results.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34689756_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230110000 +0800" stop="20261230113000 +0800" channel="Star Jalsha">
     <title lang="en">Gangaa</title>
-    <desc lang="en">S1 , E293 : Growing up as an orphan, Gangaa moves through life fighting societal injustice. Later, she crosses paths with Arjun, a righteous cop, which changes the course of her life.</desc>
+    <desc lang="en">S1 , E293 : Upali is heartbroken after learning things about Promit and struggles with her feelings for him. However, Gangaa comes to help her.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33318319_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230113000 +0800" stop="20261230120000 +0800" channel="Star Jalsha">
@@ -45691,12 +45940,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230120000 +0800" stop="20261230123000 +0800" channel="Star Jalsha">
     <title lang="en">Ashirbad</title>
-    <desc lang="en">S1 , E93 : After falling in love with Mallar, the youngest son in an affection-starved, all-male family, Meghla sets out to turn their disorganised residence into a warm, loving home.</desc>
+    <desc lang="en">S1 , E93 : Meghla becomes furious when Arpan tries to murder Bhairab. Meanwhile, she promises Mallar that Arpan will pay for harming Bhairab.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34213891_b_h10_aa.jpg"/>
   </programme>
   <programme start="20261230123000 +0800" stop="20261230130000 +0800" channel="Star Jalsha">
     <title lang="en">Kumkum</title>
-    <desc lang="en">S1 , E196 : Defying her 'ill-fated' reputation, the resilient widow Kumkum marries Ishan and revitalises their declining leather enterprise. Furthermore, her visionary designs subsequently catalyse this global triumph.</desc>
+    <desc lang="en">S1 , E196 : Dipti's special guest, Nandini, takes on the role of judge for the baking contest. Meanwhile, Kumkum and Kartik share an exciting moment when the results are announced.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33394825_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230130000 +0800" stop="20261230133000 +0800" channel="Star Jalsha">
@@ -45706,7 +45955,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230133000 +0800" stop="20261230140000 +0800" channel="Star Jalsha">
     <title lang="en">Sangsarer Sangkirtan</title>
-    <desc lang="en">S1 , E226 : Shanti ignites a rivalry with her father-in-law after she marries Jayanta. Later, they both team up to save their heritage.</desc>
+    <desc lang="en">S1 , E226 : Tarapodo gives away Bongshi's ancestral blanket, ruining Shanti's plan. Meanwhile, Bongshi's gesture is appreciated by the neighbours.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p32867645_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261230140000 +0800" stop="20261230143000 +0800" channel="Star Jalsha">
@@ -51784,7 +52033,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229045900 +0800" stop="20261229052900 +0800" channel="Zee Marathi">
     <title lang="en">Lakshmi Nivas</title>
-    <desc lang="en">S1 , E682 : Lakshmi is married to Shriniwas Dalvi, who belongs to a traditional joint family. While she strives to navigate challenges, she supports her husband's dreams.</desc>
+    <desc lang="en">S1 , E682 : Ishita grows visibly upset after hearing Jayant talk in his sleep. Later, her sudden shift in demeanour leaves Jayant completely baffled.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p29094815_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261229052900 +0800" stop="20261229055900 +0800" channel="Zee Marathi">
@@ -51804,7 +52053,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229065900 +0800" stop="20261229073000 +0800" channel="Zee Marathi">
     <title lang="en">Lakshmi Nivas</title>
-    <desc lang="en">S1 , E682 : Lakshmi is married to Shriniwas Dalvi, who belongs to a traditional joint family. While she strives to navigate challenges, she supports her husband's dreams.</desc>
+    <desc lang="en">S1 , E682 : Ishita grows visibly upset after hearing Jayant talk in his sleep. Later, her sudden shift in demeanour leaves Jayant completely baffled.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p29094815_b_h10_ab.jpg"/>
   </programme>
   <programme start="20261229073000 +0800" stop="20261229080000 +0800" channel="Zee Marathi">
@@ -51819,7 +52068,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229083000 +0800" stop="20261229090000 +0800" channel="Zee Marathi">
     <title lang="en">Kamali</title>
-    <desc lang="en">S1 , E528 : A courageous kabaddi champion hailing from the countryside of Maharashtra challenges her family's expectations by venturing to Mumbai in pursuit of her aspirations.</desc>
+    <desc lang="en">S1 , E528 : Emotions run high among the family members during Kamali's Haldi celebrations. Meanwhile, Kamini makes an unexpected visit to Rohit's residence.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p30594191_b_h8_ad.jpg"/>
   </programme>
   <programme start="20261229090000 +0800" stop="20261229093000 +0800" channel="Zee Marathi">
@@ -51884,12 +52133,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229153000 +0800" stop="20261229160000 +0800" channel="Zee Marathi">
     <title lang="en">Savlayachi Janu Savali</title>
-    <desc lang="en">S1 , E778 : A woman with a dusky complexion and a melodious voice faces various obstacles. Her life gets entangled with a man whose mother wants a beautiful bride for him.</desc>
+    <desc lang="en">S1 , E778 : Sarang and Bablu step into the kitchen to manage the morning chores for Amruta. Later, Amruta has a notable encounter with Savali.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p29097156_b_h10_ae.jpg"/>
   </programme>
   <programme start="20261229160000 +0800" stop="20261229163000 +0800" channel="Zee Marathi">
     <title lang="en">Kamali</title>
-    <desc lang="en">S1 , E529 : A bold kabaddi player from rural Maharashtra defies her family and moves to Mumbai to follow her dreams. She returns with knowledge to fight early marriage, staying rooted in her culture.</desc>
+    <desc lang="en">S1 , E529 : A courageous kabaddi champion hailing from the countryside of Maharashtra challenges her family's expectations by venturing to Mumbai in pursuit of her aspirations.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p30594191_b_h8_ad.jpg"/>
   </programme>
   <programme start="20261229163000 +0800" stop="20261229170000 +0800" channel="Zee Marathi">
@@ -51944,7 +52193,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229213000 +0800" stop="20261229220000 +0800" channel="Zee Marathi">
     <title lang="en">Krushnaichya Leki</title>
-    <desc lang="en">S1 , E184 : An emotional Marathi drama centred on the bonds between daughters and family, weaving love, sacrifice and dramatic turns into a heartfelt tale of relationships, resilience and devotion.</desc>
+    <desc lang="en">S1 , E184 : Facing abandonment and pain, a resilient single mother and her three daughters stand united and strong, weathering life's various challenges with perseverance and grace.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33371774_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261229220000 +0800" stop="20261229223000 +0800" channel="Zee Marathi">
@@ -51972,12 +52221,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
     <desc lang="en">S1 , E478 : Taarini leads a dual life to avenge her mum whilst grappling with harsh truths that test her resolve as both dutiful daughter and daring undercover cop.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p30905426_b_h10_ac.jpg"/>
   </programme>
-  <programme start="20261230003000 +0800" stop="20261230010000 +0800" channel="Zee Marathi">
+  <programme start="20261230003000 +0800" stop="20261230010100 +0800" channel="Zee Marathi">
     <title lang="en">Yetech Ata Mi Nandayala</title>
     <desc lang="en">S1 , E22 : Ruthless moneylender Thakubai rules her Satara household through fear until her grandson Abhijeet marries bold Shivani, who challenges Thakubai's cruelty to bring love back home.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p34752296_b_h8_ab.jpg"/>
   </programme>
-  <programme start="20261230010000 +0800" stop="20261230013000 +0800" channel="Zee Marathi">
+  <programme start="20261230010100 +0800" stop="20261230013000 +0800" channel="Zee Marathi">
     <title lang="en">Devmanus Madhla Adhyay</title>
     <desc lang="en">S1 , E510 : The notorious serial killer, Dr Ajitkumar Dev, relocates to Varanasi where he assumes the identity of Gopal, a tailor who disappeared years ago, and continues his reign of terror.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p30349871_b_h8_ac.jpg"/>
@@ -52032,12 +52281,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
     <desc lang="en">S1 , E510 : The notorious serial killer, Dr Ajitkumar Dev, relocates to Varanasi where he assumes the identity of Gopal, a tailor who disappeared years ago, and continues his reign of terror.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p30349871_b_h8_ac.jpg"/>
   </programme>
-  <programme start="20261230063000 +0800" stop="20261230070000 +0800" channel="Zee Marathi">
+  <programme start="20261230063000 +0800" stop="20261230065900 +0800" channel="Zee Marathi">
     <title lang="en">Veen Doghantali Hi Tutena</title>
     <desc lang="en">S1 , E167 : Swanandi and Samar marry for convenience. Over time, their bond deepens with trust, love and understanding, proving that love can grow unexpectedly.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p30905430_b_h10_ac.jpg"/>
   </programme>
-  <programme start="20261230070000 +0800" stop="20261230073000 +0800" channel="Zee Marathi">
+  <programme start="20261230065900 +0800" stop="20261230073000 +0800" channel="Zee Marathi">
     <title lang="en">Lakshmi Nivas</title>
     <desc lang="en">S1 , E680 : Janhavi attempts to halt Ishita's wedding while challenging Lakshmi for concealing the truth about Jayant.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p29094815_b_h10_ab.jpg"/>
@@ -52054,7 +52303,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230083000 +0800" stop="20261230090000 +0800" channel="Zee Marathi">
     <title lang="en">Kamali</title>
-    <desc lang="en">S1 , E529 : A bold kabaddi player from rural Maharashtra defies her family and moves to Mumbai to follow her dreams. She returns with knowledge to fight early marriage, staying rooted in her culture.</desc>
+    <desc lang="en">S1 , E529 : A courageous kabaddi champion hailing from the countryside of Maharashtra challenges her family's expectations by venturing to Mumbai in pursuit of her aspirations.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p30594191_b_h8_ad.jpg"/>
   </programme>
   <programme start="20261230090000 +0800" stop="20261230093000 +0800" channel="Zee Marathi">
@@ -52149,7 +52398,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230183000 +0800" stop="20261230190000 +0800" channel="Zee Marathi">
     <title lang="en">Krushnaichya Leki</title>
-    <desc lang="en">S1 , E184 : An emotional Marathi drama centred on the bonds between daughters and family, weaving love, sacrifice and dramatic turns into a heartfelt tale of relationships, resilience and devotion.</desc>
+    <desc lang="en">S1 , E184 : Facing abandonment and pain, a resilient single mother and her three daughters stand united and strong, weathering life's various challenges with perseverance and grace.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33371774_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261230190000 +0800" stop="20261230193000 +0800" channel="Zee Marathi">
@@ -52718,9 +52967,9 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
     <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/klN7lrpJ.jpg"/>
   </programme>
   <programme start="20261229083000 +0800" stop="20261229090000 +0800" channel="Zee Tamil">
-    <title lang="en">RJR Hospital</title>
-    <desc lang="en">S1 , E44 : A medical professional sheds light on a range of treatments provided by a reputed hospital whilst sharing a few tips and suggestions on staying safe.</desc>
-    <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p25355634_b_h10_aa.jpg"/>
+    <title lang="en">Free Ticket</title>
+    <desc lang="en">S1 , E1631 : A comprehensive compilation of songs and snippets from some of the most popular and trending Tamil movies is played to entertain the audience.</desc>
+    <icon src="https://d21egrkhbash7t.cloudfront.net/dasimages/channel/landscape/1056x594/klN7lrpJ.jpg"/>
   </programme>
   <programme start="20261229090000 +0800" stop="20261229093000 +0800" channel="Zee Tamil">
     <title lang="en">Teleshopping</title>
@@ -52799,7 +53048,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229173000 +0800" stop="20261229180000 +0800" channel="Zee Tamil">
     <title lang="en">Salangai Oli</title>
-    <desc lang="en">S1 , E788 : A tragedy separates Bhoomi and Gagan from their fathers, but Bhoomi hopes to find her roots, while Gagan despises his father. As fate entwines them, will truth bridge the chasm between hope and hate?</desc>
+    <desc lang="en">S1 , E788 : Tragedy orphans Bhoomi and Gagan. Bhoomi yearns to find her roots, while Gagan resents his father. However, as their paths cross, truth will pave the way to hope.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p30953754_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261229180000 +0800" stop="20261229183000 +0800" channel="Zee Tamil">
@@ -52834,7 +53083,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229210000 +0800" stop="20261229213000 +0800" channel="Zee Tamil">
     <title lang="en">Parijadam</title>
-    <desc lang="en">S1 , E395 : After losing her parents and hearing in a tragic accident, Isai is forced to marry Vishal when her aunt Rukmini manipulates her horoscope to meet Subadra's strict astrological beliefs.</desc>
+    <desc lang="en">S1 , E395 : After a tragic accident leaves Isai orphaned, her aunt Rukmini fakes her horoscope to satisfy Subadra's rigid astrological demands and secure a marriage to Vishal.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p31143416_b_h8_aa.jpg"/>
   </programme>
   <programme start="20261229213000 +0800" stop="20261229220000 +0800" channel="Zee Tamil">
@@ -52849,7 +53098,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229223000 +0800" stop="20261229230000 +0800" channel="Zee Tamil">
     <title lang="en">Samanthi</title>
-    <desc lang="en">S1 , E122 : Hoping for a fresh start, a humble village girl moves to the busy city, where bold choices and unexpected encounters completely reshape her future forever.</desc>
+    <desc lang="en">S1 , E122 : A modest country woman takes a daring step by relocating to an urban center. Meanwhile, this brave transition alters the entire course of her future.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33589718_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261229230000 +0800" stop="20261229233000 +0800" channel="Zee Tamil">
@@ -52859,12 +53108,12 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261229233000 +0800" stop="20261230000000 +0800" channel="Zee Tamil">
     <title lang="en">Karthigai Deepam</title>
-    <desc lang="en">S1 , E1490 : Deepa, a talented singer, faces discrimination as she's dusky. But meeting Karthikeyan, a successful businessman, changes her life drastically. Will Deepa be able to stand tall against societal norms?</desc>
+    <desc lang="en">S1 , E1490 : Deepa, a talented woman, faces discrimination due to her complexion. However, her life changes when she meets Karthikeyan, a businessman.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p24166601_b_h8_af.jpg"/>
   </programme>
   <programme start="20261230000000 +0800" stop="20261230003000 +0800" channel="Zee Tamil">
     <title lang="en">Karthigai Deepam</title>
-    <desc lang="en">S1 , E1491 : Deepa, a talented singer, faces discrimination as she's dusky. But meeting Karthikeyan, a successful businessman, changes her life drastically. Will Deepa be able to stand tall against societal norms?</desc>
+    <desc lang="en">S1 , E1491 : Deepa, a talented woman, faces discrimination due to her complexion. However, her life changes when she meets Karthikeyan, a businessman.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p24166601_b_h8_af.jpg"/>
   </programme>
   <programme start="20261230003000 +0800" stop="20261230010000 +0800" channel="Zee Tamil">
@@ -52994,7 +53243,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230140000 +0800" stop="20261230143000 +0800" channel="Zee Tamil">
     <title lang="en">Samanthi</title>
-    <desc lang="en">S1 , E122 : Hoping for a fresh start, a humble village girl moves to the busy city, where bold choices and unexpected encounters completely reshape her future forever.</desc>
+    <desc lang="en">S1 , E122 : A modest country woman takes a daring step by relocating to an urban center. Meanwhile, this brave transition alters the entire course of her future.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p33589718_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230143000 +0800" stop="20261230150000 +0800" channel="Zee Tamil">
@@ -53004,17 +53253,17 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230150000 +0800" stop="20261230153000 +0800" channel="Zee Tamil">
     <title lang="en">Karthigai Deepam</title>
-    <desc lang="en">S1 , E1490 : Deepa, a talented singer, faces discrimination as she's dusky. But meeting Karthikeyan, a successful businessman, changes her life drastically. Will Deepa be able to stand tall against societal norms?</desc>
+    <desc lang="en">S1 , E1490 : Deepa, a talented woman, faces discrimination due to her complexion. However, her life changes when she meets Karthikeyan, a businessman.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p24166601_b_h8_af.jpg"/>
   </programme>
   <programme start="20261230153000 +0800" stop="20261230160000 +0800" channel="Zee Tamil">
     <title lang="en">Karthigai Deepam</title>
-    <desc lang="en">S1 , E1491 : Deepa, a talented singer, faces discrimination as she's dusky. But meeting Karthikeyan, a successful businessman, changes her life drastically. Will Deepa be able to stand tall against societal norms?</desc>
+    <desc lang="en">S1 , E1491 : Deepa, a talented woman, faces discrimination due to her complexion. However, her life changes when she meets Karthikeyan, a businessman.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p24166601_b_h8_af.jpg"/>
   </programme>
   <programme start="20261230160000 +0800" stop="20261230163000 +0800" channel="Zee Tamil">
     <title lang="en">Varisu</title>
-    <desc lang="en">S1 , E472 : Janakambal wants her carefree grandson Cibi to take over her business. She brings in Tamil to guide him, but it's unclear if Cibi is ready to change his ways.</desc>
+    <desc lang="en">S1 , E472 : Savvy businesswoman Janakambal enlists Tamil to reform her wayward grandson Cibi, hoping he'll prove worthy of inheriting her empire.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p30590230_b_h10_ac.jpg"/>
   </programme>
   <programme start="20261230163000 +0800" stop="20261230170000 +0800" channel="Zee Tamil">
@@ -53054,7 +53303,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230200000 +0800" stop="20261230203000 +0800" channel="Zee Tamil">
     <title lang="en">Varisu</title>
-    <desc lang="en">S1 , E472 : Janakambal wants her carefree grandson Cibi to take over her business. She brings in Tamil to guide him, but it's unclear if Cibi is ready to change his ways.</desc>
+    <desc lang="en">S1 , E472 : Savvy businesswoman Janakambal enlists Tamil to reform her wayward grandson Cibi, hoping he'll prove worthy of inheriting her empire.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p30590230_b_h10_ac.jpg"/>
   </programme>
   <programme start="20261230203000 +0800" stop="20261230210000 +0800" channel="Zee Tamil">
@@ -53074,7 +53323,7 @@ A tulou is not only a safe place to live, but also the crystallization of the cu
   </programme>
   <programme start="20261230220000 +0800" stop="20261230223000 +0800" channel="Zee Tamil">
     <title lang="en">Thirumangalyam</title>
-    <desc lang="en">S1 , E308 : Seetha faces family duties, social pressure and love, seeking dignity through marriage and self-respect while balancing illegitimacy, relationships and redemption in a restrictive society.</desc>
+    <desc lang="en">S1 , E308 : Lakshmi, an orphan subjected to her stepmother's cruelty, briefly tastes the promise of a better life upon meeting Thiru, before circumstances conspire to crush her hopes once more.</desc>
     <icon src="https://mena-img-cdn-lb.aws.playco.com/assets/p11310624_b_h8_ab.jpg"/>
   </programme>
   <programme start="20261230223000 +0800" stop="20261230230000 +0800" channel="Zee Tamil">

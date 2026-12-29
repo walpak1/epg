@@ -1477,15 +1477,6 @@
     <title lang="en">Unwind With ITV4</title>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/6Dv76O9mtWd6m7DzIavtsf/b3d491289679b8030eae7b4a7db58f2d/itv4.png"/>
   </programme>
-  <programme start="20261229151000 +0800" stop="20261229165600 +0800" channel="FAST8.itvx">
-    <title lang="en">Grace</title>
-    <sub-title lang="en">S6,E1 Left You Dead</sub-title>
-    <desc lang="en">When the wife of a Brighton property developer is reported missing, Grace is plunged into a tangled investigation where everyone involved has something to hide.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/6rtWiU6OtjkfT9Npfc5P0X/93055b91fe2b1cc98d041cdbd8c6421f/ITV_CrimeDrama_Lockup.png"/>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S6 E1</episode-num>
-    <episode-num system="xmltv_ns">5.0.</episode-num>
-  </programme>
   <programme start="20261229165600 +0800" stop="20261229184000 +0800" channel="FAST8.itvx">
     <title lang="en">Grace</title>
     <sub-title lang="en">S6,E2 Capture You Dead</sub-title>
@@ -1495,137 +1486,139 @@
     <episode-num system="onscreen">S6 E2</episode-num>
     <episode-num system="xmltv_ns">5.1.</episode-num>
   </programme>
-  <programme start="20261229150300 +0800" stop="20261229155800 +0800" channel="FAST13.itvx">
+  <programme start="20261229184000 +0800" stop="20261229202500 +0800" channel="FAST8.itvx">
+    <title lang="en">Grace</title>
+    <sub-title lang="en">S6,E3 Dead Man's Game</sub-title>
+    <desc lang="en">The stabbing of a teenager on a council estate stirs up old demons for Grace, and Branson's investigation into a masked armed robbery leads to tensions in CID.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/6rtWiU6OtjkfT9Npfc5P0X/93055b91fe2b1cc98d041cdbd8c6421f/ITV_CrimeDrama_Lockup.png"/>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S6 E3</episode-num>
+    <episode-num system="xmltv_ns">5.2.</episode-num>
+  </programme>
+  <programme start="20261229174800 +0800" stop="20261229184200 +0800" channel="FAST13.itvx">
     <title lang="en">The Only Way is Essex</title>
-    <sub-title lang="en">S37,E3</sub-title>
-    <desc lang="en">In Vietnam, Ella and Dan have a heart to heart on the beach. Meanwhile, back in Essex, Billy has news for Jordan about the wedding.</desc>
+    <sub-title lang="en">S37,E6</sub-title>
+    <desc lang="en">The Vietnam trip may be over, but the fallout is only just beginning. Resentment still lingers among the group, and a shocking revelation stops Elma in her tracks.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/2roGiP2lXYjDk5eqPbJtvs/feb5d0cc11ed601ed342f79429c2ac83/TOWIETV.png"/>
     <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S37 E3</episode-num>
-    <episode-num system="xmltv_ns">36.2.</episode-num>
+    <episode-num system="onscreen">S37 E6</episode-num>
+    <episode-num system="xmltv_ns">36.5.</episode-num>
   </programme>
-  <programme start="20261229155800 +0800" stop="20261229165300 +0800" channel="FAST13.itvx">
+  <programme start="20261229184200 +0800" stop="20261229193700 +0800" channel="FAST13.itvx">
     <title lang="en">The Only Way is Essex</title>
-    <sub-title lang="en">S37,E4</sub-title>
-    <desc lang="en">The heat is well and truly on in Vietnam as Freddie reaches his boiling point. In Essex, Saff opens up to Lauren about Ella's accusation.</desc>
+    <sub-title lang="en">S37,E7</sub-title>
+    <desc lang="en">A rift tears through Girl Band, and everyone's loyalty is called into question. Amy confronts Harry and Wills, and Ella and Dani partake in some scream therapy.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/2roGiP2lXYjDk5eqPbJtvs/feb5d0cc11ed601ed342f79429c2ac83/TOWIETV.png"/>
     <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S37 E4</episode-num>
-    <episode-num system="xmltv_ns">36.3.</episode-num>
+    <episode-num system="onscreen">S37 E7</episode-num>
+    <episode-num system="xmltv_ns">36.6.</episode-num>
   </programme>
-  <programme start="20261229141200 +0800" stop="20261229160100 +0800" channel="FAST10.itvx">
-    <title lang="en">Black Narcissus</title>
-    <desc lang="en">Extraordinary melodrama about repressed love based on Rumer Godden's novel.  When nuns travel to the Himalayas to set up a mission, the region stirs long-buried feelings within.</desc>
+  <programme start="20261229174700 +0800" stop="20261229192600 +0800" channel="FAST10.itvx">
+    <title lang="en">Paranorman</title>
+    <desc lang="en">Light-hearted comedy horror about a boy who is misunderstood by his family, but who has a unique ability to talk to ghosts &amp; zombies. Can he save his town from an old curse?</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5dxkmYQbMIgzettppEwhjG/f4124bb1546c57d8acdd6f2f5ce5ba52/tbirdslogo-Recovered.png"/>
     <category lang="en">Film</category>
   </programme>
-  <programme start="20261229160100 +0800" stop="20261229174700 +0800" channel="FAST10.itvx">
-    <title lang="en">Kubo and the Two Strings</title>
-    <desc lang="en">Thrilling animated adventure about a plucky young kid. When Kubo summons an evil spirit, he must find his fallen samurai father’s weapons and unleash his own magical powers.</desc>
+  <programme start="20261229192600 +0800" stop="20261229210100 +0800" channel="FAST10.itvx">
+    <title lang="en">The Boxtrolls</title>
+    <desc lang="en">Ben Kingsley and Jared Harris lend their voices to this quirky adventure comedy. An orphan sets out a daring plan to save the lives of his misfit (and pretty mischievous) pals.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5dxkmYQbMIgzettppEwhjG/f4124bb1546c57d8acdd6f2f5ce5ba52/tbirdslogo-Recovered.png"/>
     <category lang="en">Film</category>
   </programme>
-  <programme start="20261229150400 +0800" stop="20261229155900 +0800" channel="FAST3.itvx">
+  <programme start="20261229174700 +0800" stop="20261229184200 +0800" channel="FAST3.itvx">
     <title lang="en">The Chase</title>
-    <sub-title lang="en">Episode 146</sub-title>
-    <desc lang="en">Bradley Walsh guides Phil originally from Wakefield, Laura from Abergavenny, Jay from London and Andrea from Cornwall as they take on a Chaser in a battle of wits.</desc>
+    <desc lang="en">Bradley Walsh hosts as four strangers - Elena, Adrian, Jess and Ben - come together in the hope that they can take on a Chaser as a team and leave with thousands of pounds.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/1qjkPCSIfR1nYPYcLyKef2/dea8a504e77a4771ae0d07c7cfb8c351/TheChase.png"/>
     <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S16 E146</episode-num>
-    <episode-num system="xmltv_ns">15.145.</episode-num>
+    <episode-num system="onscreen">S16 E149</episode-num>
+    <episode-num system="xmltv_ns">15.148.</episode-num>
   </programme>
-  <programme start="20261229155900 +0800" stop="20261229165200 +0800" channel="FAST3.itvx">
+  <programme start="20261229184200 +0800" stop="20261229193700 +0800" channel="FAST3.itvx">
     <title lang="en">The Chase</title>
-    <sub-title lang="en">Episode 147</sub-title>
-    <desc lang="en">Bradley Walsh hosts as contestants Bethany from Plymouth, Caroline from London, Stu from Hull and Naresh from Ashton-under-Lyne join forces in the hope that their four brains can beat one, but that one brain does happen to belong to a Chaser.</desc>
+    <sub-title lang="en">Episode 150</sub-title>
+    <desc lang="en">Bradley Walsh hosts as Ben from Swindon, Kieran from Rawtenstall, Fi from Dorset and Roxy from Sheffield come together in the hope that they can take on one of the country's finest quiz brains as a team and win thousands of pounds.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/1qjkPCSIfR1nYPYcLyKef2/dea8a504e77a4771ae0d07c7cfb8c351/TheChase.png"/>
     <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S16 E147</episode-num>
-    <episode-num system="xmltv_ns">15.146.</episode-num>
+    <episode-num system="onscreen">S16 E150</episode-num>
+    <episode-num system="xmltv_ns">15.149.</episode-num>
   </programme>
-  <programme start="20261229153200 +0800" stop="20261229155900 +0800" channel="FAST14.itvx">
+  <programme start="20261229175300 +0800" stop="20261229182100 +0800" channel="FAST14.itvx">
     <title lang="en">Classic Coronation Street</title>
-    <sub-title lang="en">11/05/09 - Tara Gets Revenge</sub-title>
-    <desc lang="en">Tara takes revenge on Dev the cheat in spectacular fashion.</desc>
+    <sub-title lang="en">16/04/79 - Enter Audrey</sub-title>
+    <desc lang="en">Gail Potter's 21st birthday brings the mother of all surprises to her engagement party.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/1bela7cOFKhS1g04hqgkb1/f60bf4338ead7abc2f06c9706285e27f/1x1_logo.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S50 E92</episode-num>
-    <episode-num system="xmltv_ns">49.91.</episode-num>
+    <episode-num system="onscreen">S20 E31</episode-num>
+    <episode-num system="xmltv_ns">19.30.</episode-num>
   </programme>
-  <programme start="20261229155900 +0800" stop="20261229162700 +0800" channel="FAST14.itvx">
+  <programme start="20261229182100 +0800" stop="20261229185200 +0800" channel="FAST14.itvx">
     <title lang="en">Classic Coronation Street</title>
-    <sub-title lang="en">The Death of Dierdre</sub-title>
-    <desc lang="en">As Deirdre's loved ones gather to mark her 60th birthday, an old friend delivers heartbreaking news.</desc>
+    <sub-title lang="en">29/10/69 - Coach Crash</sub-title>
+    <desc lang="en">The residents of Coronation Street go on a coach trip to the Lake District.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/1bela7cOFKhS1g04hqgkb1/f60bf4338ead7abc2f06c9706285e27f/1x1_logo.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S56 E134</episode-num>
-    <episode-num system="xmltv_ns">55.133.</episode-num>
+    <episode-num system="onscreen">S10 E86</episode-num>
+    <episode-num system="xmltv_ns">9.85.</episode-num>
   </programme>
-  <programme start="20261229150700 +0800" stop="20261229161500 +0800" channel="FAST15.itvx">
+  <programme start="20261229180100 +0800" stop="20261229191200 +0800" channel="FAST15.itvx">
     <title lang="en">The Walking Dead</title>
-    <sub-title lang="en">S7,E4 The Walking Dead: Service</sub-title>
-    <desc lang="en">Rick and the people of Alexandria receive a sobering visit from Negan and his group.</desc>
+    <sub-title lang="en">S7,E7 The Walking Dead: Sing Me a Song</sub-title>
+    <desc lang="en">Carl and Jesus find themselves on their way to the Sanctuary.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3OwBLMGK02eYAulQUXZhb9/f3897536ff65b92677ea50e70f0a8f27/BRAND_AMC_TheWalkingDeadUniverse_IMAGE006_PNG.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S7 E4</episode-num>
-    <episode-num system="xmltv_ns">6.3.</episode-num>
+    <episode-num system="onscreen">S7 E7</episode-num>
+    <episode-num system="xmltv_ns">6.6.</episode-num>
   </programme>
-  <programme start="20261229161500 +0800" stop="20261229170500 +0800" channel="FAST15.itvx">
+  <programme start="20261229191200 +0800" stop="20261229202000 +0800" channel="FAST15.itvx">
     <title lang="en">The Walking Dead</title>
-    <sub-title lang="en">S7,E5 The Walking Dead: Go Getters</sub-title>
-    <desc lang="en">Members of the group hope to find safety at the Hilltop before it's too late.</desc>
+    <sub-title lang="en">S7,E8 The Walking Dead: Hearts Still Beating</sub-title>
+    <desc lang="en">With members out scavenging for supplies, Negan's unwelcome visit to Alexandria continues.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3OwBLMGK02eYAulQUXZhb9/f3897536ff65b92677ea50e70f0a8f27/BRAND_AMC_TheWalkingDeadUniverse_IMAGE006_PNG.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S7 E5</episode-num>
-    <episode-num system="xmltv_ns">6.4.</episode-num>
+    <episode-num system="onscreen">S7 E8</episode-num>
+    <episode-num system="xmltv_ns">6.7.</episode-num>
   </programme>
-  <programme start="20261229141600 +0800" stop="20261229154700 +0800" channel="FAST16.itvx">
-    <title lang="en">Carry On Girls</title>
-    <desc lang="en">Sid James stars among the girls, girls, girls in this witty comedy. A councillor decides a beauty contest will boost his town’s economy - but he doesn’t bet on opposition.</desc>
+  <programme start="20261229172000 +0800" stop="20261229185300 +0800" channel="FAST16.itvx">
+    <title lang="en">Carry On Emmannuelle</title>
+    <desc lang="en">A French diplomat decides to focus his energies on bettering his career, while his neglected wife decides to look for some male attention. Will it cause a public scandal?</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/Tvv19BUUJB1Dc0Vn1fxgW/1b71c943973e8659424487af75ff6b66/logo-itv-carryon2.png"/>
     <category lang="en">Film</category>
   </programme>
-  <programme start="20261229154700 +0800" stop="20261229172000 +0800" channel="FAST16.itvx">
-    <title lang="en">Carry On Behind</title>
-    <desc lang="en">Cheeky comedy about two professors, each thrilled by the discovery of Roman ruins on a campsite - but they don't bank on the saucy antics of the other holiday makers.</desc>
+  <programme start="20261229185300 +0800" stop="20261229203000 +0800" channel="FAST16.itvx">
+    <title lang="en">Carry On... Follow That Camel</title>
+    <desc lang="en">Desert-themed high jinks abound in this Foreign Legion spoof about a disgraced aristocrat who gets under the skin of an arrogant sergeant. Now beautifully remastered!</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/Tvv19BUUJB1Dc0Vn1fxgW/1b71c943973e8659424487af75ff6b66/logo-itv-carryon2.png"/>
     <category lang="en">Film</category>
   </programme>
-  <programme start="20261229150800 +0800" stop="20261229153500 +0800" channel="FAST17.itvx">
-    <title lang="en">Sorry, I Didn't Know</title>
-    <sub-title lang="en">S4,E1</sub-title>
-    <desc lang="en">Kae Kurd, Kiri Pritchard-Mclean, Oti Mabuse and Jordan Stephens join team leaders Chizzy Akudolu and Eddie Kadi to take viewers on a tour of Black British history.</desc>
+  <programme start="20261229172200 +0800" stop="20261229185500 +0800" channel="FAST17.itvx">
+    <title lang="en">Carry On Up The Jungle</title>
+    <desc lang="en">There’s tent-hopping, bird-spotting fun to be had in this safari-themed comedy set in Africa. Some unlikely explorers delve into the jungle in search of a rare bird.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4e4aO1OGl1QI5cx3EE6PCc/dd556e088b8e26c72f08e3b715508093/itv-comedy-logo.png"/>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S4 E1</episode-num>
-    <episode-num system="xmltv_ns">3.0.</episode-num>
+    <category lang="en">Film</category>
   </programme>
-  <programme start="20261229153500 +0800" stop="20261229160200 +0800" channel="FAST17.itvx">
-    <title lang="en">Sorry, I Didn't Know</title>
-    <sub-title lang="en">S4,E2</sub-title>
-    <desc lang="en">Nabil Abdulrashid, Paul Chowdhry, Adjani Salmon and Sarah Keyworth join team leaders Chizzy Akudolu and Eddie Kadi to take viewers on a tour of Black British history.</desc>
+  <programme start="20261229185500 +0800" stop="20261229203100 +0800" channel="FAST17.itvx">
+    <title lang="en">Carry On Up The Khyber</title>
+    <desc lang="en">Expect lashings of innuendo in this delightfully remastered comedy set in 1890s India. Trouble looms as the third Foot &amp; Mouth regiment protect their outpost.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4e4aO1OGl1QI5cx3EE6PCc/dd556e088b8e26c72f08e3b715508093/itv-comedy-logo.png"/>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S4 E2</episode-num>
-    <episode-num system="xmltv_ns">3.1.</episode-num>
+    <category lang="en">Film</category>
   </programme>
-  <programme start="20261229152500 +0800" stop="20261229153700 +0800" channel="FAST6.itvx">
+  <programme start="20261229180900 +0800" stop="20261229182000 +0800" channel="FAST6.itvx">
     <title lang="en">Bob the Builder</title>
-    <sub-title lang="en">S2,E23 Apples Everywhere</sub-title>
-    <desc lang="en">CGI-animated adventures. When Flame the horse creates chaos in an apple orchard, Bob and Muck must work out what to do with the damaged apples.</desc>
+    <sub-title lang="en">S2,E37 Bricks and Mortar</sub-title>
+    <desc lang="en">CGI-animated adventures. Bob saves the day when Leo gets a bricklaying job wrong, and Muck hopes that he can get a certificate for cleaning up Bob's yard.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/7cQcK18rZ9ssKtDsoDP47S/5fe8943093162cab6ff0e4caa063a089/ITVXKids.png"/>
     <category lang="en">Childrens</category>
-    <episode-num system="onscreen">S2 E23</episode-num>
-    <episode-num system="xmltv_ns">1.22.</episode-num>
+    <episode-num system="onscreen">S2 E37</episode-num>
+    <episode-num system="xmltv_ns">1.36.</episode-num>
   </programme>
-  <programme start="20261229153700 +0800" stop="20261229154800 +0800" channel="FAST6.itvx">
+  <programme start="20261229182000 +0800" stop="20261229183200 +0800" channel="FAST6.itvx">
     <title lang="en">Bob the Builder</title>
-    <sub-title lang="en">S2,E24 Muck the Safety Officer</sub-title>
-    <desc lang="en">CGI-animated adventures of the popular builder and his friends. Muck is safety officer when the team repair a sinkhole.</desc>
+    <sub-title lang="en">S2,E38 Scoop's Scoops</sub-title>
+    <desc lang="en">CGI-animated adventures of the popular builder and his friends. When a thunderstorm cuts the power in Chef Tattie's restaurant, Bob and the team set to work cleaning up the mess, only for Scoop and Leo to stop cleaning and start selling ice creams.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/7cQcK18rZ9ssKtDsoDP47S/5fe8943093162cab6ff0e4caa063a089/ITVXKids.png"/>
     <category lang="en">Childrens</category>
-    <episode-num system="onscreen">S2 E24</episode-num>
-    <episode-num system="xmltv_ns">1.23.</episode-num>
+    <episode-num system="onscreen">S2 E38</episode-num>
+    <episode-num system="xmltv_ns">1.37.</episode-num>
   </programme>
   <programme start="20261229140000 +0800" stop="20261230135900 +0800" channel="FAST22.itvx">
     <title lang="en">Space Live - Powered by Sen</title>
@@ -1636,101 +1629,95 @@
     <episode-num system="onscreen">S1 E1</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
   </programme>
-  <programme start="20261229151000 +0800" stop="20261229160500 +0800" channel="FAST5.itvx">
-    <title lang="en">Monkey Island</title>
-    <sub-title lang="en">S1,E1 A Mother's Tale</sub-title>
-    <desc lang="en">The 40-strong King troop has the run of the Sri Lankan temple ruins they call home, but Ana, whose new baby is due any day, is at the bottom of the pecking order. Follow her struggle to find food during the most difficult dry season in years.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4xICGB849oEi7Nop3SWlgr/94c367d324b5428549977cc799c353ea/ITV_NatureTime_Lockup2__1_.png"/>
-    <category lang="en">Wildlife</category>
-    <episode-num system="onscreen">S1 E1</episode-num>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-  <programme start="20261229160500 +0800" stop="20261229170000 +0800" channel="FAST5.itvx">
-    <title lang="en">Monkey Island</title>
-    <sub-title lang="en">S1,E2 Leaving Home</sub-title>
-    <desc lang="en">A teenage toque macaque has led an idyllic life in the ancient Sri Lankan temples his troop calls home. But as adulthood approaches, he’ll soon have to leave the safety of the ruins and find a new troop. Join his journey into a daunting new world.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4xICGB849oEi7Nop3SWlgr/94c367d324b5428549977cc799c353ea/ITV_NatureTime_Lockup2__1_.png"/>
-    <category lang="en">Wildlife</category>
-    <episode-num system="onscreen">S1 E2</episode-num>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261229153000 +0800" stop="20261229163700 +0800" channel="FAST9.itvx">
-    <title lang="en">Love Island</title>
-    <sub-title lang="en">S8,E44</sub-title>
-    <desc lang="en">Snog Marry Pie continues, Billy and Danica discuss where things are going with them, Dami and Indiyah talk about their future, and the Islanders are invited to a VIP party.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3itg2dJFj2WLT35tUhfA1K/72d79a4c9ccfdf6ef626c8b5d5ff0a0e/LoveIsland.png"/>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S8 E44</episode-num>
-    <episode-num system="xmltv_ns">7.43.</episode-num>
-  </programme>
-  <programme start="20261229163700 +0800" stop="20261229173000 +0800" channel="FAST9.itvx">
-    <title lang="en">Love Island</title>
-    <sub-title lang="en">S8,E45</sub-title>
-    <desc lang="en">Two Islanders are dumped from the Villa, Andrew and Tasha talk moving in together, and the remaining Islanders are surprised with four new bombshells.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3itg2dJFj2WLT35tUhfA1K/72d79a4c9ccfdf6ef626c8b5d5ff0a0e/LoveIsland.png"/>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S8 E45</episode-num>
-    <episode-num system="xmltv_ns">7.44.</episode-num>
-  </programme>
-  <programme start="20261229145500 +0800" stop="20261229154900 +0800" channel="FAST20.itvx">
-    <title lang="en">Homicide Hunter</title>
+  <programme start="20261229175500 +0800" stop="20261229184900 +0800" channel="FAST5.itvx">
+    <title lang="en">Over Australia</title>
     <sub-title lang="en">S1,E1</sub-title>
-    <desc lang="en">Five people are shot in a cold-blooded robbery. The suspect sets a fire destroying evidence, leaving Kenda a surveillance photo. An exhaustive search ends in a chilling confrontation.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5A5M9GwGzPXWq4pXR9NWOp/6fad6a774fb57da5de34ec677decdff2/1x1_tile.png"/>
-    <category lang="en">Factual</category>
+    <desc lang="en">From the vast, dry plains of the interior come some of Australia’s most recognised imagery, such as the monolithic red rock of Uluru and the bounding red kangaroo. But how did the arid centre of the continent come to be?</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4xICGB849oEi7Nop3SWlgr/94c367d324b5428549977cc799c353ea/ITV_NatureTime_Lockup2__1_.png"/>
+    <category lang="en">Wildlife</category>
     <episode-num system="onscreen">S1 E1</episode-num>
     <episode-num system="xmltv_ns">0.0.</episode-num>
   </programme>
-  <programme start="20261229154900 +0800" stop="20261229164300 +0800" channel="FAST20.itvx">
-    <title lang="en">Homicide Hunter</title>
+  <programme start="20261229184900 +0800" stop="20261229194400 +0800" channel="FAST5.itvx">
+    <title lang="en">Over Australia</title>
     <sub-title lang="en">S1,E2</sub-title>
-    <desc lang="en">Mother of 3 Dianne Hood is shot to death by a masked gunman on her way home from a Lupus support meeting. Joe Kenda uncovers a sordid web of lust and greed, revealing a killer no one ever expected.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5A5M9GwGzPXWq4pXR9NWOp/6fad6a774fb57da5de34ec677decdff2/1x1_tile.png"/>
-    <category lang="en">Factual</category>
+    <desc lang="en">Created by titanic forces and spanning 3,700 km along the eastern edge of Australia, the Great Dividing Range separates two very different worlds. Aerial footage and intimate studies reveal how species survive and thrive in this mountain home.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4xICGB849oEi7Nop3SWlgr/94c367d324b5428549977cc799c353ea/ITV_NatureTime_Lockup2__1_.png"/>
+    <category lang="en">Wildlife</category>
     <episode-num system="onscreen">S1 E2</episode-num>
     <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
-  <programme start="20261229145800 +0800" stop="20261229154300 +0800" channel="FAST7.itvx">
+  <programme start="20261229173000 +0800" stop="20261229183600 +0800" channel="FAST9.itvx">
+    <title lang="en">Love Island</title>
+    <sub-title lang="en">S8,E46</sub-title>
+    <desc lang="en">The four new bombshells enter the villa, the Islanders play truth or dare, Jamie, Reece, Nathalia and Lacey head out on dates, and Adam and Paige chat after their own date.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3itg2dJFj2WLT35tUhfA1K/72d79a4c9ccfdf6ef626c8b5d5ff0a0e/LoveIsland.png"/>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S8 E46</episode-num>
+    <episode-num system="xmltv_ns">7.45.</episode-num>
+  </programme>
+  <programme start="20261229183600 +0800" stop="20261229194500 +0800" channel="FAST9.itvx">
+    <title lang="en">Love Island</title>
+    <sub-title lang="en">S8,E47</sub-title>
+    <desc lang="en">Indiyah and Dami head to the hideaway, Ekin-Su and Nathalia compete in a pancake challenge, the boys take on an obstacle course in You've Got Male, and a recoupling surprises.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3itg2dJFj2WLT35tUhfA1K/72d79a4c9ccfdf6ef626c8b5d5ff0a0e/LoveIsland.png"/>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S8 E47</episode-num>
+    <episode-num system="xmltv_ns">7.46.</episode-num>
+  </programme>
+  <programme start="20261229173700 +0800" stop="20261229183100 +0800" channel="FAST20.itvx">
+    <title lang="en">Homicide Hunter</title>
+    <sub-title lang="en">S1,E4</sub-title>
+    <desc lang="en">Teen runaway Maggie Fetty is found strangled to death on a mountain road. An anonymous tipster blames Maggie's best friend, but she accuses a mental patient with multiple personalities.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5A5M9GwGzPXWq4pXR9NWOp/6fad6a774fb57da5de34ec677decdff2/1x1_tile.png"/>
+    <category lang="en">Factual</category>
+    <episode-num system="onscreen">S1 E4</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+  </programme>
+  <programme start="20261229183100 +0800" stop="20261229192500 +0800" channel="FAST20.itvx">
+    <title lang="en">Homicide Hunter</title>
+    <sub-title lang="en">S1,E5</sub-title>
+    <desc lang="en">Soldier and young father Layne Schmidtke is brutally beaten to death by a mob of teenagers. Kenda must reconstruct the chaotic scene through forensic evidence and witness testimonies.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5A5M9GwGzPXWq4pXR9NWOp/6fad6a774fb57da5de34ec677decdff2/1x1_tile.png"/>
+    <category lang="en">Factual</category>
+    <episode-num system="onscreen">S1 E5</episode-num>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+  </programme>
+  <programme start="20261229180000 +0800" stop="20261229184600 +0800" channel="FAST7.itvx">
     <title lang="en">Secret Crush</title>
-    <sub-title lang="en">S2,E14</sub-title>
-    <desc lang="en">Kirsty met Jack in primary school and it's taken her fifteen years to build up the courage to confess her crush. Rory takes a risk with his colleague. Romeo and Bobbie return!</desc>
+    <sub-title lang="en">S2,E18</sub-title>
+    <desc lang="en">Ayoub thinks he and his crush Harriet are a match made in the gym. After facing rejection last time, Rob flies over from Ireland once more to meet a brand new crush.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5QmuRQKMe5KbCjL970chzL/82f09f0d8896509c7410b1c2bd934fb7/itvSigned__1_.png"/>
     <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S2 E14</episode-num>
-    <episode-num system="xmltv_ns">1.13.</episode-num>
+    <episode-num system="onscreen">S2 E18</episode-num>
+    <episode-num system="xmltv_ns">1.17.</episode-num>
   </programme>
-  <programme start="20261229154300 +0800" stop="20261229162900 +0800" channel="FAST7.itvx">
+  <programme start="20261229184600 +0800" stop="20261229193100 +0800" channel="FAST7.itvx">
     <title lang="en">Secret Crush</title>
-    <sub-title lang="en">S2,E15</sub-title>
-    <desc lang="en">Leah has flown from Greece to prove her love to fellow holiday rep Jamie. Nell has been struggling to find the words to tell Kai they're her crush. Will she finally spit it out?</desc>
+    <sub-title lang="en">S2,E19</sub-title>
+    <desc lang="en">Tyler reveals his crush to Tay. Ring girl Paris wants to get some deeper feelings from of her crush, whilst Emilia wants Luke for more than just a party.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/5QmuRQKMe5KbCjL970chzL/82f09f0d8896509c7410b1c2bd934fb7/itvSigned__1_.png"/>
     <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S2 E15</episode-num>
-    <episode-num system="xmltv_ns">1.14.</episode-num>
+    <episode-num system="onscreen">S2 E19</episode-num>
+    <episode-num system="xmltv_ns">1.18.</episode-num>
   </programme>
-  <programme start="20261229150500 +0800" stop="20261229153400 +0800" channel="FAST19.itvx">
+  <programme start="20261229180100 +0800" stop="20261229183000 +0800" channel="FAST19.itvx">
     <title lang="en">Captain Scarlet</title>
-    <sub-title lang="en">S1,E11 The Heart of New York</sub-title>
-    <desc lang="en">As the Mysterons threaten to destroy the ‘Heart of New York’, Scarlet and Blue investigate the theft of Grade A Security documents from the Spectrum security vaults.</desc>
+    <sub-title lang="en">S1,E14 Model Spy</sub-title>
+    <desc lang="en">Captain Scarlet goes undercover as a Fashion PR when models are endangered by the Mysterons.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3154HA9RKzU4fBlqNYEus7/e48cd374000ce18d8ceee3bf3baee8eb/tbirdslogo.png"/>
     <category lang="en">Childrens</category>
-    <episode-num system="onscreen">S1 E11</episode-num>
-    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <episode-num system="onscreen">S1 E14</episode-num>
+    <episode-num system="xmltv_ns">0.13.</episode-num>
   </programme>
-  <programme start="20261229153400 +0800" stop="20261229160400 +0800" channel="FAST19.itvx">
+  <programme start="20261229183000 +0800" stop="20261229190000 +0800" channel="FAST19.itvx">
     <title lang="en">Captain Scarlet</title>
-    <sub-title lang="en">S1,E19 Dangerous Rendezvous</sub-title>
-    <desc lang="en">Following a special discovery, Spectrum makes contact with the Mysterons in order to negotiate peace.</desc>
+    <sub-title lang="en">S1,E7 The Trap</sub-title>
+    <desc lang="en">Following the latest Mysteron threat, Scarlet is dispatched to supervise security at the International Air Conference at Glen Garry Castle. Discovering a plot to gun down the delegates, he is captured and thrown in the castle dungeons...</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/3154HA9RKzU4fBlqNYEus7/e48cd374000ce18d8ceee3bf3baee8eb/tbirdslogo.png"/>
     <category lang="en">Childrens</category>
-    <episode-num system="onscreen">S1 E19</episode-num>
-    <episode-num system="xmltv_ns">0.18.</episode-num>
-  </programme>
-  <programme start="20261229151300 +0800" stop="20261229165000 +0800" channel="FAST1.itvx">
-    <title lang="en">A Heavenly Christmas</title>
-    <desc lang="en">Kristin Davis, Eric McCormack and Shirley MacLaine star in this magical festive romance. A reluctant Christmas angel gets a shot at love while helping someone else.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4L81YGfY8cLXWLYg5zadFF/05473afb02e7b70a49faee1fe4d27adf/09_Logo_ArtLoader__1_.png"/>
-    <category lang="en">Film</category>
+    <episode-num system="onscreen">S1 E7</episode-num>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
   </programme>
   <programme start="20261229165000 +0800" stop="20261229182300 +0800" channel="FAST1.itvx">
     <title lang="en">My Christmas Prince</title>
@@ -1738,23 +1725,29 @@
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4L81YGfY8cLXWLYg5zadFF/05473afb02e7b70a49faee1fe4d27adf/09_Logo_ArtLoader__1_.png"/>
     <category lang="en">Film</category>
   </programme>
-  <programme start="20261229145300 +0800" stop="20261229154800 +0800" channel="FAST4.itvx">
-    <title lang="en">In With A Shout</title>
+  <programme start="20261229182300 +0800" stop="20261229195200 +0800" channel="FAST1.itvx">
+    <title lang="en">The Holiday Sitter</title>
+    <desc lang="en">A workaholic bachelor finds himself in an unexpected romance. When Sam gets tasked with babysitting, he recruits help from a handsome neighbour.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/4L81YGfY8cLXWLYg5zadFF/05473afb02e7b70a49faee1fe4d27adf/09_Logo_ArtLoader__1_.png"/>
+    <category lang="en">Film</category>
+  </programme>
+  <programme start="20261229174000 +0800" stop="20261229183600 +0800" channel="FAST4.itvx">
+    <title lang="en">Celebrity Lingo</title>
+    <sub-title lang="en">S1,E3</sub-title>
+    <desc lang="en">RuPaul hosts as Welsh duo Charlotte Church and Carys Eleri compete for charity vs broadcasters Clare Balding and Alice Arnold, plus DJs Rickie Haywood-Williams and Melvin Odoom.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/keA8ygf8d4v92gpRfHmzu/1c7835b0622ebe65e787670d872b2d39/logo-itv-satnight.png"/>
+    <category lang="en">Entertainment</category>
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261229183600 +0800" stop="20261229193200 +0800" channel="FAST4.itvx">
+    <title lang="en">Celebrity Lingo</title>
     <sub-title lang="en">S1,E5</sub-title>
-    <desc lang="en">Joel Dommett presents as two families compete to win big - in this episode, the Trupia-Melluish family from Milton Keynes and the Murray family from Newcastle battle it out to win.</desc>
+    <desc lang="en">RuPaul hosts as pop stars Kimberly Wyatt and Una Healy play for charity vs sport legends John Barnes and Katarina Johnson-Thompson, and Loose Women's Kelle Bryan and Katie Piper.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/keA8ygf8d4v92gpRfHmzu/1c7835b0622ebe65e787670d872b2d39/logo-itv-satnight.png"/>
     <category lang="en">Entertainment</category>
     <episode-num system="onscreen">S1 E5</episode-num>
     <episode-num system="xmltv_ns">0.4.</episode-num>
-  </programme>
-  <programme start="20261229154800 +0800" stop="20261229164400 +0800" channel="FAST4.itvx">
-    <title lang="en">In With A Shout</title>
-    <sub-title lang="en">S1,E6</sub-title>
-    <desc lang="en">Joel Dommett presents as the Welch family from Northampton and the Nelson family from Southampton are on the show, both hoping to win big by shouting at the telly.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/keA8ygf8d4v92gpRfHmzu/1c7835b0622ebe65e787670d872b2d39/logo-itv-satnight.png"/>
-    <category lang="en">Entertainment</category>
-    <episode-num system="onscreen">S1 E6</episode-num>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
   </programme>
   <programme start="20261229140000 +0800" stop="20261230135900 +0800" channel="FAST11.itvx">
     <title lang="en">Yankee Candle Cosy Xmas: Roaring Fire 24/7</title>
@@ -1762,32 +1755,23 @@
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/6LaAa4l5QMa1DxTe9yRi7R/ba57f8a570cf49b3a15d718452b0d74e/yankeecandle-Logo_Tile_1x1.png"/>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20261229140400 +0800" stop="20261229155000 +0800" channel="FAST12.itvx">
+  <programme start="20261229173500 +0800" stop="20261229192100 +0800" channel="FAST12.itvx">
     <title lang="en">Midsomer Murders</title>
-    <sub-title lang="en">S14,E3 Echoes of the Dead</sub-title>
-    <desc lang="en">Pam Ferris guest stars. When a young woman is found dressed as a bride and drowned in a bath, it triggers a spate of ghoulish, wedding-themed murders. Is history repeating itself?</desc>
+    <sub-title lang="en">S14,E5 The Sleeper Under the Hill</sub-title>
+    <desc lang="en">Fingers point at local druids when a farmer is found murdered at a sacred stone circle, but Barnaby wonders if basic human greed is the real motive.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/2Je2uvxSQQMnM7alo6956p/c171dc2158472333b566d3e16c383482/MidsomerMurders.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S14 E3</episode-num>
-    <episode-num system="xmltv_ns">13.2.</episode-num>
+    <episode-num system="onscreen">S14 E5</episode-num>
+    <episode-num system="xmltv_ns">13.4.</episode-num>
   </programme>
-  <programme start="20261229155000 +0800" stop="20261229173500 +0800" channel="FAST12.itvx">
+  <programme start="20261229192100 +0800" stop="20261229210600 +0800" channel="FAST12.itvx">
     <title lang="en">Midsomer Murders</title>
-    <sub-title lang="en">S14,E4 The Oblong Murders</sub-title>
-    <desc lang="en">Barnaby sends Jones undercover to investigate the disappearance of a female member of a New Age cult - is the case linked to a deadly boat explosion?</desc>
+    <sub-title lang="en">S14,E6 The Night of the Stag</sub-title>
+    <desc lang="en">When a missing man turns up dead in a vat of cider, Barnaby and Jones must hunt for a killer in a Midsomer village that is steeped in bizarre local traditions.</desc>
     <icon src="https://images.ctfassets.net/bd5zurrrnk1g/2Je2uvxSQQMnM7alo6956p/c171dc2158472333b566d3e16c383482/MidsomerMurders.png"/>
     <category lang="en">Drama</category>
-    <episode-num system="onscreen">S14 E4</episode-num>
-    <episode-num system="xmltv_ns">13.3.</episode-num>
-  </programme>
-  <programme start="20261229152700 +0800" stop="20261229171300 +0800" channel="FAST2.itvx">
-    <title lang="en">Vera</title>
-    <sub-title lang="en">S4,E1 On Harbour Street</sub-title>
-    <desc lang="en">Investigating a mysterious death, DCI Vera Stanhope finds herself in a quiet coastal town with clues that keep revolving around one street.</desc>
-    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/28u2JWDVeus5FJeXDmLFH/1fa4e4cbb57926639cc9fc633aa22cde/Vera.png"/>
-    <category lang="en">Drama</category>
-    <episode-num system="onscreen">S4 E1</episode-num>
-    <episode-num system="xmltv_ns">3.0.</episode-num>
+    <episode-num system="onscreen">S14 E6</episode-num>
+    <episode-num system="xmltv_ns">13.5.</episode-num>
   </programme>
   <programme start="20261229171300 +0800" stop="20261229185800 +0800" channel="FAST2.itvx">
     <title lang="en">Vera</title>
@@ -1797,5 +1781,14 @@
     <category lang="en">Drama</category>
     <episode-num system="onscreen">S4 E2</episode-num>
     <episode-num system="xmltv_ns">3.1.</episode-num>
+  </programme>
+  <programme start="20261229185800 +0800" stop="20261229204400 +0800" channel="FAST2.itvx">
+    <title lang="en">Vera</title>
+    <sub-title lang="en">S4,E3 The Deer Hunters</sub-title>
+    <desc lang="en">When a suspected poacher is found dead from a gunshot wound, Vera must unearth the real truth behind his return to the Northumberland moors.</desc>
+    <icon src="https://images.ctfassets.net/bd5zurrrnk1g/28u2JWDVeus5FJeXDmLFH/1fa4e4cbb57926639cc9fc633aa22cde/Vera.png"/>
+    <category lang="en">Drama</category>
+    <episode-num system="onscreen">S4 E3</episode-num>
+    <episode-num system="xmltv_ns">3.2.</episode-num>
   </programme>
 </tv>
